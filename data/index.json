@@ -2,7 +2,7 @@
  "name": "PluginTrace open data",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "method": "https://plugintrace.com/method/",
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "reports": [
   {
    "slug": "contact-form-7",
@@ -237,12 +237,84 @@
    "data": "https://plugintrace.com/data/code-snippets.json"
   },
   {
+   "slug": "complianz-gdpr",
+   "plugin": "Complianz GDPR/CCPA Cookie Consent Banner",
+   "version": "7.5.9",
+   "tested": "20261127",
+   "report": "https://plugintrace.com/plugins/complianz-gdpr/",
+   "data": "https://plugintrace.com/data/complianz-gdpr.json"
+  },
+  {
+   "slug": "cookie-law-info",
+   "plugin": "CookieYes",
+   "version": "3.5.10",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/cookie-law-info/",
+   "data": "https://plugintrace.com/data/cookie-law-info.json"
+  },
+  {
+   "slug": "custom-post-type-ui",
+   "plugin": "Custom Post Type UI",
+   "version": "1.19.3",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/custom-post-type-ui/",
+   "data": "https://plugintrace.com/data/custom-post-type-ui.json"
+  },
+  {
+   "slug": "disable-comments",
+   "plugin": "Disable Comments",
+   "version": "2.9.2",
+   "tested": "20261124",
+   "report": "https://plugintrace.com/plugins/disable-comments/",
+   "data": "https://plugintrace.com/data/disable-comments.json"
+  },
+  {
+   "slug": "elementskit-lite",
+   "plugin": "ElementsKit Elementor Addons",
+   "version": "4.3.0",
+   "tested": "20261129",
+   "report": "https://plugintrace.com/plugins/elementskit-lite/",
+   "data": "https://plugintrace.com/data/elementskit-lite.json"
+  },
+  {
+   "slug": "essential-addons-for-elementor-lite",
+   "plugin": "Essential Addons for Elementor",
+   "version": "6.8.10",
+   "tested": "20261129",
+   "report": "https://plugintrace.com/plugins/essential-addons-for-elementor-lite/",
+   "data": "https://plugintrace.com/data/essential-addons-for-elementor-lite.json"
+  },
+  {
+   "slug": "ewww-image-optimizer",
+   "plugin": "EWWW Image Optimizer",
+   "version": "8.9.2",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/ewww-image-optimizer/",
+   "data": "https://plugintrace.com/data/ewww-image-optimizer.json"
+  },
+  {
+   "slug": "hostinger-reach",
+   "plugin": "Hostinger Reach",
+   "version": "1.8.12",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/hostinger-reach/",
+   "data": "https://plugintrace.com/data/hostinger-reach.json"
+  },
+  {
    "slug": "astra-sites",
    "plugin": "Starter Templates",
    "version": "4.7.13",
    "tested": "20261125",
    "report": "https://plugintrace.com/plugins/astra-sites/",
    "data": "https://plugintrace.com/data/astra-sites.json"
+  },
+  {
+   "slug": "google-sitemap-generator",
+   "plugin": "XML Sitemap Generator for Google",
+   "version": "4.1.25",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/google-sitemap-generator/",
+   "data": "https://plugintrace.com/data/google-sitemap-generator.json"
   },
   {
    "slug": "polylang",

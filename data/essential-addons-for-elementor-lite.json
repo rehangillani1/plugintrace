@@ -1,0 +1,61 @@
+{
+ "slug": "essential-addons-for-elementor-lite",
+ "version": "6.8.10",
+ "wordpress": "7.1.5",
+ "run": "20261129T132141Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "_wpdeveloper_plugin_pointer_priority",
+    "eael_lr_form_messages_cleaned",
+    "eael_save_settings",
+    "eael_setup_wizard",
+    "eael_version",
+    "essential-addons-for-elementor-lite_notices"
+   ],
+   "left_after_uninstall": [
+    "_wpdeveloper_plugin_pointer_priority",
+    "eael_lr_form_messages_cleaned",
+    "eael_save_settings",
+    "eael_setup_wizard",
+    "eael_version",
+    "essential-addons-for-elementor-lite_notices"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

@@ -1,0 +1,48 @@
+[
+ {
+  "version": "1.8.11",
+  "run": "20261124T195046Z",
+  "wordpress": "7.1.5",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [],
+   "sends": [],
+   "visitor_cookies": [
+    "__cf_bm"
+   ],
+   "visitor_hosts": [
+    "cdn-reach.hostinger.com"
+   ],
+   "left": {
+    "cron": 0,
+    "options": 1,
+    "tables": 3
+   },
+   "cache_safe": true
+  }
+ },
+ {
+  "version": "1.8.12",
+  "run": "20261125T132341Z",
+  "wordpress": "7.1.5",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [],
+   "sends": [],
+   "visitor_cookies": [
+    "__cf_bm"
+   ],
+   "visitor_hosts": [
+    "cdn-reach.hostinger.com"
+   ],
+   "left": {
+    "cron": 0,
+    "options": 1,
+    "tables": 3
+   },
+   "cache_safe": true
+  }
+ }
+]

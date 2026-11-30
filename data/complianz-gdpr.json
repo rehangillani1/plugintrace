@@ -1,0 +1,122 @@
+{
+ "slug": "complianz-gdpr",
+ "version": "7.5.9",
+ "wordpress": "7.1.5",
+ "run": "20261127T011948Z",
+ "method": 2,
+ "outbound": [
+  {
+   "method": "POST",
+   "host": "notifications.complianz.io",
+   "path": "/",
+   "count": 1,
+   "phases": [
+    "cron"
+   ],
+   "contexts": [
+    "cli"
+   ],
+   "code_at": [
+    "config/warnings.php:143"
+   ],
+   "body_keys": [
+    "language",
+    "version"
+   ],
+   "query_keys": [],
+   "sends": [],
+   "status": [
+    "200"
+   ]
+  }
+ ],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_cmplz_cookiebanners",
+    "wp_cmplz_cookies",
+    "wp_cmplz_dnsmpd",
+    "wp_cmplz_services"
+   ],
+   "left_after_uninstall": [
+    "wp_cmplz_cookiebanners",
+    "wp_cmplz_cookies",
+    "wp_cmplz_dnsmpd",
+    "wp_cmplz_services"
+   ]
+  },
+  "options": {
+   "added": [
+    "_wp_suggested_policy_text_has_changed",
+    "cmplz-current-version",
+    "cmplz_activation_time",
+    "cmplz_cbdb_version",
+    "cmplz_cookietable_version",
+    "cmplz_dn_attempts",
+    "cmplz_dnsmpd_db_version",
+    "cmplz_first_version",
+    "cmplz_generate_new_cookiepolicy_snapshot",
+    "cmplz_options",
+    "cmplz_preloaded_privacy_info",
+    "cmplz_transients",
+    "cmplz_wsc_onboarding_status"
+   ],
+   "left_after_uninstall": [
+    "_wp_suggested_policy_text_has_changed",
+    "cmplz-current-version",
+    "cmplz_activation_time",
+    "cmplz_cbdb_version",
+    "cmplz_cookietable_version",
+    "cmplz_dn_attempts",
+    "cmplz_dnsmpd_db_version",
+    "cmplz_first_version",
+    "cmplz_generate_new_cookiepolicy_snapshot",
+    "cmplz_options",
+    "cmplz_preloaded_privacy_info",
+    "cmplz_transients",
+    "cmplz_wsc_onboarding_status"
+   ]
+  },
+  "cron": {
+   "added": [
+    "cmplz_every_day_hook",
+    "cmplz_every_five_minutes_hook",
+    "cmplz_every_month_hook",
+    "cmplz_every_week_hook",
+    "cmplz_schedule_create_wsc_site_id"
+   ],
+   "left_after_uninstall": [
+    "cmplz_every_day_hook",
+    "cmplz_every_five_minutes_hook",
+    "cmplz_every_month_hook",
+    "cmplz_every_week_hook",
+    "cmplz_schedule_create_wsc_site_id"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

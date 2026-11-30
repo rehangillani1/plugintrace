@@ -1,0 +1,85 @@
+{
+ "slug": "cookie-law-info",
+ "version": "3.5.10",
+ "wordpress": "7.1.5",
+ "run": "20261126T132149Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [
+    {
+     "name": "cookieyes-consent",
+     "domain": "localhost",
+     "session": false,
+     "http_only": false,
+     "expires": 1827235379
+    }
+   ],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_cky_banners",
+    "wp_cky_cookie_categories",
+    "wp_cky_cookies"
+   ],
+   "left_after_uninstall": [
+    "wp_cky_banners",
+    "wp_cky_cookie_categories",
+    "wp_cky_cookies"
+   ]
+  },
+  "options": {
+   "added": [
+    "cky_activation_context",
+    "cky_banner_template",
+    "cky_banners_table_version",
+    "cky_cookie_category_table_version",
+    "cky_cookie_consent_lite_db_version",
+    "cky_cookie_table_version",
+    "cky_gcm_settings",
+    "cky_missing_tables",
+    "cky_settings",
+    "wt_cli_version"
+   ],
+   "left_after_uninstall": [
+    "cky_activation_context",
+    "cky_banner_template",
+    "cky_banners_table_version",
+    "cky_cookie_category_table_version",
+    "cky_cookie_consent_lite_db_version",
+    "cky_cookie_table_version",
+    "cky_gcm_settings",
+    "cky_missing_tables",
+    "cky_settings",
+    "wt_cli_version"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

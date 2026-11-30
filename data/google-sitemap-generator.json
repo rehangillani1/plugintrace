@@ -1,0 +1,107 @@
+{
+ "slug": "google-sitemap-generator",
+ "version": "4.1.25",
+ "wordpress": "7.1.5",
+ "run": "20261125T014228Z",
+ "outbound": [
+  {
+   "method": "POST",
+   "host": "api.indexnow.org",
+   "path": "/indexnow/",
+   "count": 1,
+   "phases": [
+    "cron"
+   ],
+   "contexts": [
+    "cli"
+   ],
+   "code_at": [
+    "class-googlesitemapgeneratorindexnow.php:37"
+   ],
+   "body_keys": [
+    "host",
+    "key",
+    "keyLocation",
+    "urlList"
+   ],
+   "query_keys": [],
+   "sends": [
+    "site_url"
+   ],
+   "status": [
+    "429"
+   ]
+  },
+  {
+   "method": "GET",
+   "host": "wordpress.org",
+   "path": "/support/plugin/google-sitemap-generator/feed/",
+   "count": 1,
+   "phases": [
+    "cron"
+   ],
+   "contexts": [
+    "cli"
+   ],
+   "code_at": [
+    "sitemap-core.php:3112"
+   ],
+   "body_keys": [],
+   "query_keys": [],
+   "sends": [],
+   "status": [
+    "200"
+   ]
+  }
+ ],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "gsg_indexnow-admin_api_key",
+    "gsg_indexnow-is_valid_api_key",
+    "sm_options",
+    "sm_rewrite_done",
+    "sm_status"
+   ],
+   "left_after_uninstall": [
+    "sm_options",
+    "sm_status"
+   ]
+  },
+  "cron": {
+   "added": [
+    "sm_ping_daily"
+   ],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

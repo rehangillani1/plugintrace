@@ -2,7 +2,7 @@
  "name": "PluginTrace open data",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "method": "https://plugintrace.com/method/",
- "updated": "2026-11-29",
+ "updated": "2026-12-01",
  "reports": [
   {
    "slug": "contact-form-7",
@@ -63,8 +63,8 @@
   {
    "slug": "google-site-kit",
    "plugin": "Site Kit by Google",
-   "version": "1.192.0",
-   "tested": "20261124",
+   "version": "1.193.0",
+   "tested": "20261201",
    "report": "https://plugintrace.com/plugins/google-site-kit/",
    "data": "https://plugintrace.com/data/google-site-kit.json"
   },

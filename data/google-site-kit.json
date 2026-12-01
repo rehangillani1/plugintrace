@@ -1,8 +1,9 @@
 {
  "slug": "google-site-kit",
- "version": "1.192.0",
+ "version": "1.193.0",
  "wordpress": "7.1.5",
- "run": "20261124T100821Z",
+ "run": "20261201T012255Z",
+ "method": 2,
  "outbound": [],
  "browser": {
   "ran": true,

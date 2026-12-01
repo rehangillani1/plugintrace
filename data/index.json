@@ -327,8 +327,8 @@
   {
    "slug": "wp-statistics",
    "plugin": "WP Statistics",
-   "version": "14.17.1",
-   "tested": "20261128",
+   "version": "14.17.2",
+   "tested": "20261201",
    "report": "https://plugintrace.com/plugins/wp-statistics/",
    "data": "https://plugintrace.com/data/wp-statistics.json"
   },

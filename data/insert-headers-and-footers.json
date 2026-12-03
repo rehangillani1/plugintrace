@@ -1,8 +1,9 @@
 {
  "slug": "insert-headers-and-footers",
- "version": "2.4.2",
+ "version": "2.4.3",
  "wordpress": "7.1.5",
- "run": "20261124T102503Z",
+ "run": "20261203T131449Z",
+ "method": 2,
  "outbound": [],
  "browser": {
   "ran": true,
@@ -18,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],
@@ -36,8 +37,7 @@
     "ihaf_activated",
     "wpcode_admin_notices",
     "wpcode_snippets",
-    "wpcode_snippets_errors",
-    "wpcode_usage_tracking_config"
+    "wpcode_snippets_errors"
    ],
    "left_after_uninstall": [
     "ihaf_activated",
@@ -47,9 +47,7 @@
    ]
   },
   "cron": {
-   "added": [
-    "wpcode_usage_tracking_cron"
-   ],
+   "added": [],
    "left_after_uninstall": []
   }
  },

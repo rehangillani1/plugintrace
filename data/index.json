@@ -79,8 +79,8 @@
   {
    "slug": "wpforms-lite",
    "plugin": "WPForms",
-   "version": "2.0.5.2",
-   "tested": "20261124",
+   "version": "",
+   "tested": "20261203",
    "report": "https://plugintrace.com/plugins/wpforms-lite/",
    "data": "https://plugintrace.com/data/wpforms-lite.json"
   },
@@ -143,8 +143,8 @@
   {
    "slug": "insert-headers-and-footers",
    "plugin": "WPCode",
-   "version": "2.4.2",
-   "tested": "20261124",
+   "version": "2.4.3",
+   "tested": "20261203",
    "report": "https://plugintrace.com/plugins/insert-headers-and-footers/",
    "data": "https://plugintrace.com/data/insert-headers-and-footers.json"
   },

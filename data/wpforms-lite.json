@@ -1,19 +1,20 @@
 {
  "slug": "wpforms-lite",
- "version": "2.0.5.2",
+ "version": "",
  "wordpress": "7.1.5",
- "run": "20261124T191958Z",
+ "run": "20261203T131318Z",
+ "method": 2,
  "outbound": [
   {
    "method": "GET",
    "host": "wpformsapi.com",
-   "path": "/feeds/v1/splash/",
+   "path": "/feeds/v1/addons/",
    "count": 1,
    "phases": [
-    "use"
+    "activate"
    ],
    "contexts": [
-    "admin"
+    "cli"
    ],
    "code_at": [
     "src/Helpers/CacheBase.php:383"
@@ -28,7 +29,7 @@
   {
    "method": "GET",
    "host": "wpformsapi.com",
-   "path": "/feeds/v1/addons/",
+   "path": "/feeds/v1/splash/",
    "count": 1,
    "phases": [
     "use"
@@ -61,7 +62,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],
@@ -102,13 +103,13 @@
    "added": [
     "_wpforms_transient_addons.json",
     "_wpforms_transient_cache_htaccess_file",
-    "_wpforms_transient_dashboard_cache_custom_20261109_20261115_usd_lite",
     "_wpforms_transient_dashboard_cache_custom_20261116_20261122_usd_lite",
+    "_wpforms_transient_dashboard_cache_custom_20261123_20261129_usd_lite",
     "_wpforms_transient_existing_tables",
     "_wpforms_transient_splash.json",
     "_wpforms_transient_timeout_addons.json",
-    "_wpforms_transient_timeout_dashboard_cache_custom_20261109_20261115_usd_lite",
     "_wpforms_transient_timeout_dashboard_cache_custom_20261116_20261122_usd_lite",
+    "_wpforms_transient_timeout_dashboard_cache_custom_20261123_20261129_usd_lite",
     "_wpforms_transient_timeout_existing_tables",
     "_wpforms_transient_timeout_splash.json",
     "_wpforms_transient_upload_htaccess_file",
@@ -132,13 +133,13 @@
    "left_after_uninstall": [
     "_wpforms_transient_addons.json",
     "_wpforms_transient_cache_htaccess_file",
-    "_wpforms_transient_dashboard_cache_custom_20261109_20261115_usd_lite",
     "_wpforms_transient_dashboard_cache_custom_20261116_20261122_usd_lite",
+    "_wpforms_transient_dashboard_cache_custom_20261123_20261129_usd_lite",
     "_wpforms_transient_existing_tables",
     "_wpforms_transient_splash.json",
     "_wpforms_transient_timeout_addons.json",
-    "_wpforms_transient_timeout_dashboard_cache_custom_20261109_20261115_usd_lite",
     "_wpforms_transient_timeout_dashboard_cache_custom_20261116_20261122_usd_lite",
+    "_wpforms_transient_timeout_dashboard_cache_custom_20261123_20261129_usd_lite",
     "_wpforms_transient_timeout_existing_tables",
     "_wpforms_transient_timeout_splash.json",
     "_wpforms_transient_upload_htaccess_file",

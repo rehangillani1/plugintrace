@@ -1,8 +1,8 @@
 {
  "slug": "essential-addons-for-elementor-lite",
- "version": "6.8.10",
+ "version": "6.8.11",
  "wordpress": "7.1.5",
- "run": "20261129T132141Z",
+ "run": "20261202T131613Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],
@@ -36,6 +36,7 @@
    "added": [
     "_wpdeveloper_plugin_pointer_priority",
     "eael_lr_form_messages_cleaned",
+    "eael_lr_private_uploads_migrated",
     "eael_save_settings",
     "eael_setup_wizard",
     "eael_version",
@@ -44,6 +45,7 @@
    "left_after_uninstall": [
     "_wpdeveloper_plugin_pointer_priority",
     "eael_lr_form_messages_cleaned",
+    "eael_lr_private_uploads_migrated",
     "eael_save_settings",
     "eael_setup_wizard",
     "eael_version",

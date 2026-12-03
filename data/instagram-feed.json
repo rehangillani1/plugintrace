@@ -1,0 +1,92 @@
+{
+ "slug": "instagram-feed",
+ "version": "6.17.1",
+ "wordpress": "7.1.5",
+ "run": "20261126T012448Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_sbi_feed_caches",
+    "wp_sbi_feeds",
+    "wp_sbi_instagram_feed_locator",
+    "wp_sbi_instagram_feeds_posts",
+    "wp_sbi_instagram_posts",
+    "wp_sbi_sources"
+   ],
+   "left_after_uninstall": [
+    "wp_sbi_feed_caches",
+    "wp_sbi_feeds",
+    "wp_sbi_instagram_feed_locator",
+    "wp_sbi_instagram_feeds_posts",
+    "wp_sbi_instagram_posts",
+    "wp_sbi_sources"
+   ]
+  },
+  "options": {
+   "added": [
+    "sb_instagram_errors",
+    "sb_instagram_settings",
+    "sbc_legacy_optin_checked",
+    "sbi_backup_cache_status",
+    "sbi_cache_version",
+    "sbi_cron_report",
+    "sbi_db_version",
+    "sbi_rating_notice",
+    "sbi_single_cache",
+    "sbi_statuses",
+    "sbi_usage_tracking"
+   ],
+   "left_after_uninstall": [
+    "sb_instagram_errors",
+    "sb_instagram_settings",
+    "sbc_legacy_optin_checked",
+    "sbi_backup_cache_status",
+    "sbi_cache_version",
+    "sbi_cron_report",
+    "sbi_db_version",
+    "sbi_rating_notice",
+    "sbi_single_cache",
+    "sbi_statuses",
+    "sbi_usage_tracking"
+   ]
+  },
+  "cron": {
+   "added": [
+    "sb_instagram_cron_job",
+    "sb_instagram_feed_issue_email",
+    "sb_instagram_twicedaily",
+    "sbi_feed_update"
+   ],
+   "left_after_uninstall": [
+    "sbi_feed_update"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

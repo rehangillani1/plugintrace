@@ -279,8 +279,8 @@
   {
    "slug": "essential-addons-for-elementor-lite",
    "plugin": "Essential Addons for Elementor",
-   "version": "6.8.10",
-   "tested": "20261129",
+   "version": "6.8.11",
+   "tested": "20261202",
    "report": "https://plugintrace.com/plugins/essential-addons-for-elementor-lite/",
    "data": "https://plugintrace.com/data/essential-addons-for-elementor-lite.json"
   },
@@ -299,6 +299,86 @@
    "tested": "20261125",
    "report": "https://plugintrace.com/plugins/hostinger-reach/",
    "data": "https://plugintrace.com/data/hostinger-reach.json"
+  },
+  {
+   "slug": "image-optimization",
+   "plugin": "Image Optimizer",
+   "version": "1.7.8",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/image-optimization/",
+   "data": "https://plugintrace.com/data/image-optimization.json"
+  },
+  {
+   "slug": "limit-login-attempts-reloaded",
+   "plugin": "Limit Login Attempts Security",
+   "version": "3.4.11",
+   "tested": "20261202",
+   "report": "https://plugintrace.com/plugins/limit-login-attempts-reloaded/",
+   "data": "https://plugintrace.com/data/limit-login-attempts-reloaded.json"
+  },
+  {
+   "slug": "loco-translate",
+   "plugin": "Loco Translate",
+   "version": "2.8.10",
+   "tested": "20261124",
+   "report": "https://plugintrace.com/plugins/loco-translate/",
+   "data": "https://plugintrace.com/data/loco-translate.json"
+  },
+  {
+   "slug": "loginizer",
+   "plugin": "Loginizer",
+   "version": "2.1.4",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/loginizer/",
+   "data": "https://plugintrace.com/data/loginizer.json"
+  },
+  {
+   "slug": "maintenance",
+   "plugin": "Maintenance",
+   "version": "4.33",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/maintenance/",
+   "data": "https://plugintrace.com/data/maintenance.json"
+  },
+  {
+   "slug": "mailchimp-for-wp",
+   "plugin": "MC4WP",
+   "version": "4.15.0",
+   "tested": "20261124",
+   "report": "https://plugintrace.com/plugins/mailchimp-for-wp/",
+   "data": "https://plugintrace.com/data/mailchimp-for-wp.json"
+  },
+  {
+   "slug": "one-click-demo-import",
+   "plugin": "One Click Demo Import",
+   "version": "3.4.1",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/one-click-demo-import/",
+   "data": "https://plugintrace.com/data/one-click-demo-import.json"
+  },
+  {
+   "slug": "optinmonster",
+   "plugin": "Popup Builder & Popup Maker for WordPress",
+   "version": "2.18.0",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/optinmonster/",
+   "data": "https://plugintrace.com/data/optinmonster.json"
+  },
+  {
+   "slug": "regenerate-thumbnails",
+   "plugin": "Regenerate Thumbnails",
+   "version": "3.1.6",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/regenerate-thumbnails/",
+   "data": "https://plugintrace.com/data/regenerate-thumbnails.json"
+  },
+  {
+   "slug": "instagram-feed",
+   "plugin": "Smash Balloon Social Photo Feed",
+   "version": "6.17.1",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/instagram-feed/",
+   "data": "https://plugintrace.com/data/instagram-feed.json"
   },
   {
    "slug": "astra-sites",

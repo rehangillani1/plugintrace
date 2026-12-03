@@ -1,0 +1,23 @@
+[
+ {
+  "version": "2.18.0",
+  "run": "20261125T013501Z",
+  "wordpress": "7.1.5",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [
+    "a.omwpapi.com"
+   ],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 1,
+    "options": 4,
+    "tables": 0
+   },
+   "cache_safe": true
+  }
+ }
+]

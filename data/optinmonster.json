@@ -1,0 +1,85 @@
+{
+ "slug": "optinmonster",
+ "version": "2.18.0",
+ "wordpress": "7.1.5",
+ "run": "20261125T013501Z",
+ "outbound": [
+  {
+   "method": "GET",
+   "host": "a.omwpapi.com",
+   "path": "/production/wp/notifications.json",
+   "count": 1,
+   "phases": [
+    "use"
+   ],
+   "contexts": [
+    "admin"
+   ],
+   "code_at": [
+    "OMAPI/Notifications.php:212"
+   ],
+   "body_keys": [],
+   "query_keys": [
+    "t"
+   ],
+   "sends": [],
+   "status": [
+    "403"
+   ]
+  }
+ ],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "om_notifications",
+    "omapi_review",
+    "optin_monster_api",
+    "optinmonster_upgrade_completed",
+    "widget_optin-monster-api"
+   ],
+   "left_after_uninstall": [
+    "om_notifications",
+    "omapi_review",
+    "optinmonster_upgrade_completed",
+    "widget_optin-monster-api"
+   ]
+  },
+  "cron": {
+   "added": [
+    "optin_monster_api_admin_notifications_update"
+   ],
+   "left_after_uninstall": [
+    "optin_monster_api_admin_notifications_update"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

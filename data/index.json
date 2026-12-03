@@ -2,7 +2,7 @@
  "name": "PluginTrace open data",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "method": "https://plugintrace.com/method/",
- "updated": "2026-12-01",
+ "updated": "2026-12-03",
  "reports": [
   {
    "slug": "contact-form-7",
@@ -23,8 +23,8 @@
   {
    "slug": "wordpress-seo",
    "plugin": "Yoast SEO",
-   "version": "28.9",
-   "tested": "20261124",
+   "version": "29.0",
+   "tested": "20261202",
    "report": "https://plugintrace.com/plugins/wordpress-seo/",
    "data": "https://plugintrace.com/data/wordpress-seo.json"
   },
@@ -71,8 +71,8 @@
   {
    "slug": "wordfence",
    "plugin": "Wordfence Security",
-   "version": "9.1.1",
-   "tested": "20261124",
+   "version": "9.2.0",
+   "tested": "20261203",
    "report": "https://plugintrace.com/plugins/wordfence/",
    "data": "https://plugintrace.com/data/wordfence.json"
   },
@@ -287,8 +287,8 @@
   {
    "slug": "ewww-image-optimizer",
    "plugin": "EWWW Image Optimizer",
-   "version": "8.9.2",
-   "tested": "20261125",
+   "version": "8.9.3",
+   "tested": "20261203",
    "report": "https://plugintrace.com/plugins/ewww-image-optimizer/",
    "data": "https://plugintrace.com/data/ewww-image-optimizer.json"
   },

@@ -1,8 +1,9 @@
 {
  "slug": "wordfence",
- "version": "9.1.1",
+ "version": "9.2.0",
  "wordpress": "7.1.5",
- "run": "20261124T101121Z",
+ "run": "20261203T011449Z",
+ "method": 2,
  "outbound": [
   {
    "method": "GET",
@@ -28,7 +29,7 @@
   {
    "method": "GET",
    "host": "noc4.wordfence.com",
-   "path": "/v1.11/proxy-check/381.txt",
+   "path": "/v1.11/proxy-check/374.txt",
    "count": 1,
    "phases": [
     "activate"
@@ -50,26 +51,31 @@
    "method": "POST",
    "host": "noc4.wordfence.com",
    "path": "/v1.11/",
-   "count": 1,
+   "count": 2,
    "phases": [
-    "activate"
+    "activate",
+    "cron"
    ],
    "contexts": [
     "cli"
    ],
    "code_at": [
-    "lib/wfUtils.php:2924"
+    "lib/wfUtils.php:2924",
+    "lib/wordfenceClass.php:8839"
    ],
    "body_keys": [
     "callback",
-    "nonce"
+    "nonce",
+    "waf_failures"
    ],
    "query_keys": [
     "action",
+    "c",
     "h",
     "lang",
     "s",
-    "t"
+    "t",
+    "wf"
    ],
    "sends": [
     "site_url"
@@ -112,7 +118,7 @@
   {
    "method": "GET",
    "host": "noc1.wordfence.com",
-   "path": "/passwords/A2F7F.txt",
+   "path": "/passwords/E264E.txt",
    "count": 1,
    "phases": [
     "use"
@@ -122,6 +128,27 @@
    ],
    "code_at": [
     "lib/wfCredentialsController.php:69"
+   ],
+   "body_keys": [],
+   "query_keys": [],
+   "sends": [],
+   "status": [
+    "200"
+   ]
+  },
+  {
+   "method": "GET",
+   "host": "noc4.wordfence.com",
+   "path": "/v1.11/waf-rules/2347.txt",
+   "count": 1,
+   "phases": [
+    "cron"
+   ],
+   "contexts": [
+    "cli"
+   ],
+   "code_at": [
+    "lib/wordfenceClass.php:8605"
    ],
    "body_keys": [],
    "query_keys": [],
@@ -146,7 +173,7 @@
      "domain": "localhost",
      "session": false,
      "http_only": true,
-     "expires": 1795558348.514195
+     "expires": 1796303768.240488
     }
    ],
    "local_storage": []
@@ -182,7 +209,7 @@
    "outside_http_api": true
   }
  ],
- "core_calls_ignored": 43,
+ "core_calls_ignored": 49,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

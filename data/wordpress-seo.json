@@ -1,8 +1,9 @@
 {
  "slug": "wordpress-seo",
- "version": "28.9",
+ "version": "29.0",
  "wordpress": "7.1.5",
- "run": "20261124T100031Z",
+ "run": "20261202T131444Z",
+ "method": 2,
  "outbound": [],
  "browser": {
   "ran": true,
@@ -29,7 +30,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],
@@ -80,6 +81,7 @@
     "wpseo-reindex",
     "wpseo_detect_default_seo_data",
     "wpseo_expiring_store_cleanup",
+    "wpseo_myyoast_key_rotation",
     "wpseo_permalink_structure_check"
    ],
    "left_after_uninstall": [

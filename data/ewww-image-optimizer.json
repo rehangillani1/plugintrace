@@ -1,8 +1,9 @@
 {
  "slug": "ewww-image-optimizer",
- "version": "8.9.2",
+ "version": "8.9.3",
  "wordpress": "7.1.5",
- "run": "20261125T013935Z",
+ "run": "20261203T011636Z",
+ "method": 2,
  "outbound": [],
  "browser": {
   "ran": true,
@@ -18,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 1,
  "php": "8.3.37",
  "mail": [],

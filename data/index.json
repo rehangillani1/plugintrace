@@ -295,8 +295,8 @@
   {
    "slug": "hostinger-reach",
    "plugin": "Hostinger Reach",
-   "version": "1.8.12",
-   "tested": "20261125",
+   "version": "1.8.13",
+   "tested": "20261204",
    "report": "https://plugintrace.com/plugins/hostinger-reach/",
    "data": "https://plugintrace.com/data/hostinger-reach.json"
   },

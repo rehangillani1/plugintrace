@@ -1,8 +1,8 @@
 {
  "slug": "hostinger-reach",
- "version": "1.8.12",
+ "version": "1.8.13",
  "wordpress": "7.1.5",
- "run": "20261125T132341Z",
+ "run": "20261204T131816Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -23,7 +23,7 @@
      "domain": ".hostinger.com",
      "session": false,
      "http_only": true,
-     "expires": 1795614881.287458
+     "expires": 1796392161.828951
     }
    ],
    "local_storage": []
@@ -35,7 +35,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

@@ -2,7 +2,7 @@
  "name": "PluginTrace open data",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "method": "https://plugintrace.com/method/",
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "reports": [
   {
    "slug": "contact-form-7",
@@ -80,7 +80,7 @@
    "slug": "wpforms-lite",
    "plugin": "WPForms",
    "version": "",
-   "tested": "20261203",
+   "tested": "20261204",
    "report": "https://plugintrace.com/plugins/wpforms-lite/",
    "data": "https://plugintrace.com/data/wpforms-lite.json"
   },
@@ -167,8 +167,8 @@
   {
    "slug": "all-in-one-seo-pack",
    "plugin": "All in One SEO",
-   "version": "5.0.6.1",
-   "tested": "20261126",
+   "version": "",
+   "tested": "20261204",
    "report": "https://plugintrace.com/plugins/all-in-one-seo-pack/",
    "data": "https://plugintrace.com/data/all-in-one-seo-pack.json"
   },
@@ -375,8 +375,8 @@
   {
    "slug": "instagram-feed",
    "plugin": "Smash Balloon Social Photo Feed",
-   "version": "6.17.1",
-   "tested": "20261126",
+   "version": "",
+   "tested": "20261204",
    "report": "https://plugintrace.com/plugins/instagram-feed/",
    "data": "https://plugintrace.com/data/instagram-feed.json"
   },
@@ -391,8 +391,8 @@
   {
    "slug": "google-sitemap-generator",
    "plugin": "XML Sitemap Generator for Google",
-   "version": "4.1.25",
-   "tested": "20261125",
+   "version": "4.1.26",
+   "tested": "20261204",
    "report": "https://plugintrace.com/plugins/google-sitemap-generator/",
    "data": "https://plugintrace.com/data/google-sitemap-generator.json"
   },

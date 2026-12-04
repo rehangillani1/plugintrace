@@ -1,8 +1,8 @@
 {
  "slug": "all-in-one-seo-pack",
- "version": "5.0.6.1",
+ "version": "",
  "wordpress": "7.1.5",
- "run": "20261126T012019Z",
+ "run": "20261204T012239Z",
  "method": 2,
  "outbound": [
   {
@@ -33,11 +33,10 @@
    "count": 3,
    "phases": [
     "activate",
-    "use"
+    "cron"
    ],
    "contexts": [
-    "cli",
-    "ajax"
+    "cli"
    ],
    "code_at": [
     "app/Common/Traits/Helpers/Api.php:85"
@@ -45,73 +44,6 @@
    "body_keys": [],
    "query_keys": [],
    "sends": [],
-   "status": [
-    "200"
-   ]
-  },
-  {
-   "method": "GET",
-   "host": "licensing-cdn.aioseo.com",
-   "path": "/keys/lite/all-in-one-seo-pack-pro-features.json",
-   "count": 1,
-   "phases": [
-    "use"
-   ],
-   "contexts": [
-    "ajax"
-   ],
-   "code_at": [
-    "app/Common/Traits/Helpers/Api.php:85"
-   ],
-   "body_keys": [],
-   "query_keys": [],
-   "sends": [],
-   "status": [
-    "200"
-   ]
-  },
-  {
-   "method": "GET",
-   "host": "plugin-cdn.aioseo.com",
-   "path": "/notifications.json",
-   "count": 1,
-   "phases": [
-    "use"
-   ],
-   "contexts": [
-    "ajax"
-   ],
-   "code_at": [
-    "app/Common/Traits/Helpers/Api.php:85"
-   ],
-   "body_keys": [],
-   "query_keys": [],
-   "sends": [],
-   "status": [
-    "200"
-   ]
-  },
-  {
-   "method": "POST",
-   "host": "licensing.aioseo.com",
-   "path": "/v1/ai/auth/",
-   "count": 1,
-   "phases": [
-    "use"
-   ],
-   "contexts": [
-    "ajax"
-   ],
-   "code_at": [
-    "app/Common/Traits/Helpers/Api.php:54"
-   ],
-   "body_keys": [
-    "domain"
-   ],
-   "query_keys": [],
-   "sends": [
-    "site_url"
-   ],
    "status": [
     "200"
    ]
@@ -139,14 +71,16 @@
   },
   {
    "method": "GET",
-   "host": "licensing.aioseo.com",
-   "path": "/v1/ai/credits/",
-   "count": 1,
+   "host": "licensing-cdn.aioseo.com",
+   "path": "/keys/lite/all-in-one-seo-pack-pro-features.json",
+   "count": 2,
    "phases": [
-    "use"
+    "use",
+    "cron"
    ],
    "contexts": [
-    "ajax"
+    "admin",
+    "cli"
    ],
    "code_at": [
     "app/Common/Traits/Helpers/Api.php:85"
@@ -168,6 +102,73 @@
    ],
    "contexts": [
     "admin"
+   ],
+   "code_at": [
+    "app/Common/Traits/Helpers/Api.php:85"
+   ],
+   "body_keys": [],
+   "query_keys": [],
+   "sends": [],
+   "status": [
+    "200"
+   ]
+  },
+  {
+   "method": "POST",
+   "host": "licensing.aioseo.com",
+   "path": "/v1/ai/auth/",
+   "count": 1,
+   "phases": [
+    "cron"
+   ],
+   "contexts": [
+    "cli"
+   ],
+   "code_at": [
+    "app/Common/Traits/Helpers/Api.php:54"
+   ],
+   "body_keys": [
+    "domain"
+   ],
+   "query_keys": [],
+   "sends": [
+    "site_url"
+   ],
+   "status": [
+    "200"
+   ]
+  },
+  {
+   "method": "GET",
+   "host": "licensing.aioseo.com",
+   "path": "/v1/ai/credits/",
+   "count": 1,
+   "phases": [
+    "cron"
+   ],
+   "contexts": [
+    "cli"
+   ],
+   "code_at": [
+    "app/Common/Traits/Helpers/Api.php:85"
+   ],
+   "body_keys": [],
+   "query_keys": [],
+   "sends": [],
+   "status": [
+    "200"
+   ]
+  },
+  {
+   "method": "GET",
+   "host": "plugin-cdn.aioseo.com",
+   "path": "/notifications.json",
+   "count": 1,
+   "phases": [
+    "cron"
+   ],
+   "contexts": [
+    "cli"
    ],
    "code_at": [
     "app/Common/Traits/Helpers/Api.php:85"
@@ -215,8 +216,8 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 43,
- "self_calls": 3,
+ "core_calls_ignored": 48,
+ "self_calls": 1,
  "php": "8.3.37",
  "mail": [],
  "caching": {

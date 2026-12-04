@@ -1,8 +1,8 @@
 {
  "slug": "instagram-feed",
- "version": "6.17.1",
+ "version": "",
  "wordpress": "7.1.5",
- "run": "20261126T012448Z",
+ "run": "20261204T012543Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],
@@ -61,6 +61,7 @@
     "sbi_usage_tracking"
    ],
    "left_after_uninstall": [
+    "recovery_mode_email_last_sent",
     "sb_instagram_errors",
     "sb_instagram_settings",
     "sbc_legacy_optin_checked",
@@ -69,7 +70,6 @@
     "sbi_cron_report",
     "sbi_db_version",
     "sbi_rating_notice",
-    "sbi_single_cache",
     "sbi_statuses",
     "sbi_usage_tracking"
    ]

@@ -1,8 +1,9 @@
 {
  "slug": "google-sitemap-generator",
- "version": "4.1.25",
+ "version": "4.1.26",
  "wordpress": "7.1.5",
- "run": "20261125T014228Z",
+ "run": "20261204T012412Z",
+ "method": 2,
  "outbound": [
   {
    "method": "POST",
@@ -16,7 +17,7 @@
     "cli"
    ],
    "code_at": [
-    "class-googlesitemapgeneratorindexnow.php:37"
+    "class-googlesitemapgeneratorindexnow.php:42"
    ],
    "body_keys": [
     "host",
@@ -29,7 +30,7 @@
     "site_url"
    ],
    "status": [
-    "429"
+    "202"
    ]
   },
   {
@@ -44,7 +45,7 @@
     "cli"
    ],
    "code_at": [
-    "sitemap-core.php:3112"
+    "sitemap-core.php:3274"
    ],
    "body_keys": [],
    "query_keys": [],
@@ -68,7 +69,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

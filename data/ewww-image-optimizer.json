@@ -1,8 +1,8 @@
 {
  "slug": "ewww-image-optimizer",
- "version": "8.9.3",
+ "version": "8.9.4",
  "wordpress": "7.1.5",
- "run": "20261203T011636Z",
+ "run": "20261205T012150Z",
  "method": 2,
  "outbound": [],
  "browser": {

@@ -2,7 +2,7 @@
  "name": "PluginTrace open data",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "method": "https://plugintrace.com/method/",
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "reports": [
   {
    "slug": "contact-form-7",
@@ -80,7 +80,7 @@
    "slug": "wpforms-lite",
    "plugin": "WPForms",
    "version": "",
-   "tested": "20261204",
+   "tested": "20261205",
    "report": "https://plugintrace.com/plugins/wpforms-lite/",
    "data": "https://plugintrace.com/data/wpforms-lite.json"
   },
@@ -168,7 +168,7 @@
    "slug": "all-in-one-seo-pack",
    "plugin": "All in One SEO",
    "version": "",
-   "tested": "20261204",
+   "tested": "20261205",
    "report": "https://plugintrace.com/plugins/all-in-one-seo-pack/",
    "data": "https://plugintrace.com/data/all-in-one-seo-pack.json"
   },
@@ -287,8 +287,8 @@
   {
    "slug": "ewww-image-optimizer",
    "plugin": "EWWW Image Optimizer",
-   "version": "8.9.3",
-   "tested": "20261203",
+   "version": "8.9.4",
+   "tested": "20261205",
    "report": "https://plugintrace.com/plugins/ewww-image-optimizer/",
    "data": "https://plugintrace.com/data/ewww-image-optimizer.json"
   },
@@ -376,7 +376,7 @@
    "slug": "instagram-feed",
    "plugin": "Smash Balloon Social Photo Feed",
    "version": "",
-   "tested": "20261204",
+   "tested": "20261205",
    "report": "https://plugintrace.com/plugins/instagram-feed/",
    "data": "https://plugintrace.com/data/instagram-feed.json"
   },

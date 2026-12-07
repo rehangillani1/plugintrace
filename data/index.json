@@ -2,7 +2,7 @@
  "name": "PluginTrace open data",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "method": "https://plugintrace.com/method/",
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "reports": [
   {
    "slug": "contact-form-7",
@@ -80,7 +80,7 @@
    "slug": "wpforms-lite",
    "plugin": "WPForms",
    "version": "",
-   "tested": "20261206",
+   "tested": "20261207",
    "report": "https://plugintrace.com/plugins/wpforms-lite/",
    "data": "https://plugintrace.com/data/wpforms-lite.json"
   },
@@ -168,7 +168,7 @@
    "slug": "all-in-one-seo-pack",
    "plugin": "All in One SEO",
    "version": "",
-   "tested": "20261206",
+   "tested": "20261207",
    "report": "https://plugintrace.com/plugins/all-in-one-seo-pack/",
    "data": "https://plugintrace.com/data/all-in-one-seo-pack.json"
   },
@@ -263,8 +263,8 @@
   {
    "slug": "cookie-law-info",
    "plugin": "CookieYes",
-   "version": "3.5.10",
-   "tested": "20261126",
+   "version": "3.6.0",
+   "tested": "20261207",
    "report": "https://plugintrace.com/plugins/cookie-law-info/",
    "data": "https://plugintrace.com/data/cookie-law-info.json"
   },
@@ -295,8 +295,8 @@
   {
    "slug": "essential-addons-for-elementor-lite",
    "plugin": "Essential Addons for Elementor",
-   "version": "6.8.11",
-   "tested": "20261202",
+   "version": "6.8.12",
+   "tested": "20261207",
    "report": "https://plugintrace.com/plugins/essential-addons-for-elementor-lite/",
    "data": "https://plugintrace.com/data/essential-addons-for-elementor-lite.json"
   },
@@ -343,8 +343,8 @@
   {
    "slug": "loco-translate",
    "plugin": "Loco Translate",
-   "version": "2.8.10",
-   "tested": "20261124",
+   "version": "2.8.11",
+   "tested": "20261207",
    "report": "https://plugintrace.com/plugins/loco-translate/",
    "data": "https://plugintrace.com/data/loco-translate.json"
   },
@@ -416,7 +416,7 @@
    "slug": "instagram-feed",
    "plugin": "Smash Balloon Social Photo Feed",
    "version": "",
-   "tested": "20261206",
+   "tested": "20261207",
    "report": "https://plugintrace.com/plugins/instagram-feed/",
    "data": "https://plugintrace.com/data/instagram-feed.json"
   },

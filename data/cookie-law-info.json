@@ -1,8 +1,8 @@
 {
  "slug": "cookie-law-info",
- "version": "3.5.10",
+ "version": "3.6.0",
  "wordpress": "7.1.5",
- "run": "20261126T132149Z",
+ "run": "20261207T132038Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -15,7 +15,7 @@
      "domain": "localhost",
      "session": false,
      "http_only": false,
-     "expires": 1827235379
+     "expires": 1828185698
     }
    ],
    "local_storage": []
@@ -27,7 +27,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

@@ -1,8 +1,9 @@
 {
  "slug": "loco-translate",
- "version": "2.8.10",
+ "version": "2.8.11",
  "wordpress": "7.1.5",
- "run": "20261124T194624Z",
+ "run": "20261207T132504Z",
+ "method": 2,
  "outbound": [],
  "browser": {
   "ran": true,
@@ -18,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

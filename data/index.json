@@ -213,6 +213,22 @@
    "data": "https://plugintrace.com/data/wordpress-importer.json"
   },
   {
+   "slug": "tinymce-advanced",
+   "plugin": "Advanced Editor Tools",
+   "version": "5.10.1",
+   "tested": "20261124",
+   "report": "https://plugintrace.com/plugins/tinymce-advanced/",
+   "data": "https://plugintrace.com/data/tinymce-advanced.json"
+  },
+  {
+   "slug": "sg-ai-studio",
+   "plugin": "AI Agent by SiteGround",
+   "version": "2.0.1",
+   "tested": "20261130",
+   "report": "https://plugintrace.com/plugins/sg-ai-studio/",
+   "data": "https://plugintrace.com/data/sg-ai-studio.json"
+  },
+  {
    "slug": "all-in-one-wp-security-and-firewall",
    "plugin": "All-In-One Security (AIOS)",
    "version": "5.5.1",
@@ -293,6 +309,14 @@
    "data": "https://plugintrace.com/data/ewww-image-optimizer.json"
   },
   {
+   "slug": "wp-file-manager",
+   "plugin": "File Manager",
+   "version": "8.0.7",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/wp-file-manager/",
+   "data": "https://plugintrace.com/data/wp-file-manager.json"
+  },
+  {
    "slug": "hostinger-reach",
    "plugin": "Hostinger Reach",
    "version": "1.8.13",
@@ -341,6 +365,14 @@
    "data": "https://plugintrace.com/data/maintenance.json"
   },
   {
+   "slug": "worker",
+   "plugin": "ManageWP Worker",
+   "version": "4.9.39",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/worker/",
+   "data": "https://plugintrace.com/data/worker.json"
+  },
+  {
    "slug": "mailchimp-for-wp",
    "plugin": "MC4WP",
    "version": "4.15.0",
@@ -373,6 +405,14 @@
    "data": "https://plugintrace.com/data/regenerate-thumbnails.json"
   },
   {
+   "slug": "safe-svg",
+   "plugin": "Safe SVG",
+   "version": "2.5.2",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/safe-svg/",
+   "data": "https://plugintrace.com/data/safe-svg.json"
+  },
+  {
    "slug": "instagram-feed",
    "plugin": "Smash Balloon Social Photo Feed",
    "version": "",
@@ -381,12 +421,52 @@
    "data": "https://plugintrace.com/data/instagram-feed.json"
   },
   {
+   "slug": "ultimate-addons-for-gutenberg",
+   "plugin": "Spectra Legacy",
+   "version": "2.20.7",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/ultimate-addons-for-gutenberg/",
+   "data": "https://plugintrace.com/data/ultimate-addons-for-gutenberg.json"
+  },
+  {
    "slug": "astra-sites",
    "plugin": "Starter Templates",
    "version": "4.7.13",
    "tested": "20261125",
    "report": "https://plugintrace.com/plugins/astra-sites/",
    "data": "https://plugintrace.com/data/astra-sites.json"
+  },
+  {
+   "slug": "svg-support",
+   "plugin": "SVG Support",
+   "version": "2.6.4",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/svg-support/",
+   "data": "https://plugintrace.com/data/svg-support.json"
+  },
+  {
+   "slug": "wp-fastest-cache",
+   "plugin": "WP Fastest Cache",
+   "version": "1.5.5",
+   "tested": "20261125",
+   "report": "https://plugintrace.com/plugins/wp-fastest-cache/",
+   "data": "https://plugintrace.com/data/wp-fastest-cache.json"
+  },
+  {
+   "slug": "wp-multibyte-patch",
+   "plugin": "WP Multibyte Patch",
+   "version": "2.9.4",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/wp-multibyte-patch/",
+   "data": "https://plugintrace.com/data/wp-multibyte-patch.json"
+  },
+  {
+   "slug": "wp-optimize",
+   "plugin": "WP-Optimize",
+   "version": "4.7.2",
+   "tested": "20261203",
+   "report": "https://plugintrace.com/plugins/wp-optimize/",
+   "data": "https://plugintrace.com/data/wp-optimize.json"
   },
   {
    "slug": "google-sitemap-generator",

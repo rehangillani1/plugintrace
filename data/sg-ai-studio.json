@@ -1,0 +1,65 @@
+{
+ "slug": "sg-ai-studio",
+ "version": "2.0.1",
+ "wordpress": "7.1.5",
+ "run": "20261130T131606Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": [
+    "442cb944_wp_ai_studio_invalidation"
+   ]
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_sg_ai_log_events"
+   ],
+   "left_after_uninstall": [
+    "wp_sg_ai_log_events"
+   ]
+  },
+  "options": {
+   "added": [
+    "sg_ai_studio_current_version",
+    "sg_ai_studio_gutenberg_actions",
+    "sg_ai_studio_provider_connected",
+    "sg_ai_studio_update_timestamp",
+    "sg_ai_studio_version"
+   ],
+   "left_after_uninstall": [
+    "sg_ai_studio_current_version",
+    "sg_ai_studio_gutenberg_actions",
+    "sg_ai_studio_provider_connected",
+    "sg_ai_studio_update_timestamp",
+    "sg_ai_studio_version"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

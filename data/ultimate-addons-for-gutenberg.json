@@ -1,0 +1,87 @@
+{
+ "slug": "ultimate-addons-for-gutenberg",
+ "version": "2.20.7",
+ "wordpress": "7.1.5",
+ "run": "20261126T012743Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [
+    {
+     "host": "fonts.googleapis.com",
+     "path": "/css2",
+     "type": "stylesheet",
+     "count": 2,
+     "query_keys": [
+      "display",
+      "family"
+     ]
+    }
+   ],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "__uagb_activated_before",
+    "__uagb_asset_version",
+    "__uagb_do_redirect",
+    "_uagb_allow_file_generation",
+    "ast-block-templates-version",
+    "bsf_usage_migrated",
+    "nps-survey-spectra",
+    "spectra_usage_installed_time",
+    "uagb-version",
+    "uagb_block_usage_status",
+    "uagb_pages_with_spectra_count",
+    "uagb_site_url",
+    "uagb_usage_events_pending"
+   ],
+   "left_after_uninstall": [
+    "__uagb_activated_before",
+    "__uagb_asset_version",
+    "__uagb_do_redirect",
+    "_uagb_allow_file_generation",
+    "ast-block-templates-version",
+    "bsf_usage_migrated",
+    "nps-survey-spectra",
+    "spectra_usage_installed_time",
+    "uagb-version",
+    "uagb_block_usage_status",
+    "uagb_pages_with_spectra_count",
+    "uagb_site_url",
+    "uagb_usage_events_pending",
+    "uagb_usage_events_pushed"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

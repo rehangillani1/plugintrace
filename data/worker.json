@@ -1,0 +1,98 @@
+{
+ "slug": "worker",
+ "version": "4.9.39",
+ "wordpress": "7.1.5",
+ "run": "20261125T013804Z",
+ "outbound": [
+  {
+   "method": "GET",
+   "host": "cdn.managewp.com",
+   "path": "/public-keys",
+   "count": 1,
+   "phases": [
+    "cron"
+   ],
+   "contexts": [
+    "cli"
+   ],
+   "code_at": [
+    "functions.php:932"
+   ],
+   "body_keys": [],
+   "query_keys": [],
+   "sends": [],
+   "status": [
+    "200"
+   ]
+  }
+ ],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "_worker_nossl_key",
+    "_worker_public_key",
+    "mwp_container_parameters",
+    "mwp_container_site_parameters",
+    "mwp_core_autoupdate",
+    "mwp_incremental_update_active",
+    "mwp_maintenace_mode",
+    "mwp_openssl_parameters",
+    "mwp_potential_key",
+    "mwp_potential_key_time",
+    "mwp_public_keys",
+    "mwp_public_keys_refresh_time",
+    "mwp_recovering",
+    "mwp_service_key",
+    "mwp_worker_configuration",
+    "worker_migration_version"
+   ],
+   "left_after_uninstall": [
+    "mwp_incremental_update_active",
+    "mwp_openssl_parameters",
+    "mwp_potential_key",
+    "mwp_potential_key_time",
+    "mwp_public_keys",
+    "mwp_public_keys_refresh_time",
+    "mwp_service_key",
+    "worker_migration_version"
+   ]
+  },
+  "cron": {
+   "added": [
+    "mwp_update_public_keys"
+   ],
+   "left_after_uninstall": [
+    "mwp_update_public_keys"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

@@ -95,8 +95,8 @@
   {
    "slug": "updraftplus",
    "plugin": "UpdraftPlus",
-   "version": "1.26.16",
-   "tested": "20261124",
+   "version": "1.26.17",
+   "tested": "20261208",
    "report": "https://plugintrace.com/plugins/updraftplus/",
    "data": "https://plugintrace.com/data/updraftplus.json"
   },
@@ -119,8 +119,8 @@
   {
    "slug": "hostinger",
    "plugin": "Hostinger Tools",
-   "version": "3.0.84",
-   "tested": "20261125",
+   "version": "3.0.85",
+   "tested": "20261208",
    "report": "https://plugintrace.com/plugins/hostinger/",
    "data": "https://plugintrace.com/data/hostinger.json"
   },
@@ -287,8 +287,8 @@
   {
    "slug": "elementskit-lite",
    "plugin": "ElementsKit Elementor Addons",
-   "version": "4.3.0",
-   "tested": "20261129",
+   "version": "4.4.0",
+   "tested": "20261208",
    "report": "https://plugintrace.com/plugins/elementskit-lite/",
    "data": "https://plugintrace.com/data/elementskit-lite.json"
   },
@@ -319,24 +319,24 @@
   {
    "slug": "hostinger-reach",
    "plugin": "Hostinger Reach",
-   "version": "1.8.13",
-   "tested": "20261204",
+   "version": "1.8.14",
+   "tested": "20261208",
    "report": "https://plugintrace.com/plugins/hostinger-reach/",
    "data": "https://plugintrace.com/data/hostinger-reach.json"
   },
   {
    "slug": "image-optimization",
    "plugin": "Image Optimizer",
-   "version": "1.7.8",
-   "tested": "20261125",
+   "version": "1.7.9",
+   "tested": "20261208",
    "report": "https://plugintrace.com/plugins/image-optimization/",
    "data": "https://plugintrace.com/data/image-optimization.json"
   },
   {
    "slug": "limit-login-attempts-reloaded",
    "plugin": "Limit Login Attempts Security",
-   "version": "3.4.11",
-   "tested": "20261202",
+   "version": "3.4.12",
+   "tested": "20261208",
    "report": "https://plugintrace.com/plugins/limit-login-attempts-reloaded/",
    "data": "https://plugintrace.com/data/limit-login-attempts-reloaded.json"
   },
@@ -479,8 +479,8 @@
   {
    "slug": "polylang",
    "plugin": "Polylang",
-   "version": "3.9.2",
-   "tested": "20261124",
+   "version": "",
+   "tested": "20261208",
    "report": "https://plugintrace.com/plugins/polylang/",
    "data": "https://plugintrace.com/data/polylang.json"
   },

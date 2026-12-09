@@ -1,8 +1,9 @@
 {
  "slug": "image-optimization",
- "version": "1.7.8",
+ "version": "1.7.9",
  "wordpress": "7.1.5",
- "run": "20261125T014059Z",
+ "run": "20261208T133231Z",
+ "method": 2,
  "outbound": [
   {
    "method": "GET",
@@ -10,11 +11,10 @@
    "path": "/api/v1/notifications",
    "count": 2,
    "phases": [
-    "use",
+    "activate",
     "uninstall"
    ],
    "contexts": [
-    "admin",
     "cli"
    ],
    "code_at": [
@@ -75,7 +75,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 1,
  "php": "8.3.37",
  "mail": [],

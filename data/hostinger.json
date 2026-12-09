@@ -1,8 +1,8 @@
 {
  "slug": "hostinger",
- "version": "3.0.84",
+ "version": "3.0.85",
  "wordpress": "7.1.5",
- "run": "20261125T131907Z",
+ "run": "20261208T132449Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 1,
  "php": "8.3.37",
  "mail": [],

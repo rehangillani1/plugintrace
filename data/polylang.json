@@ -1,8 +1,8 @@
 {
  "slug": "polylang",
  "version": "",
- "wordpress": "7.1.5",
- "run": "20261208T133826Z",
+ "wordpress": "7.2",
+ "run": "20261209T133351Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 48,
+ "core_calls_ignored": 46,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

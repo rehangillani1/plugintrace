@@ -2,7 +2,7 @@
  "name": "PluginTrace open data",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "method": "https://plugintrace.com/method/",
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "reports": [
   {
    "slug": "contact-form-7",
@@ -80,15 +80,15 @@
    "slug": "wpforms-lite",
    "plugin": "WPForms",
    "version": "",
-   "tested": "20261208",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/wpforms-lite/",
    "data": "https://plugintrace.com/data/wpforms-lite.json"
   },
   {
    "slug": "seo-by-rank-math",
    "plugin": "Rank Math SEO",
-   "version": "1.0.283",
-   "tested": "20261125",
+   "version": "1.0.284",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/seo-by-rank-math/",
    "data": "https://plugintrace.com/data/seo-by-rank-math.json"
   },
@@ -168,7 +168,7 @@
    "slug": "all-in-one-seo-pack",
    "plugin": "All in One SEO",
    "version": "",
-   "tested": "20261208",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/all-in-one-seo-pack/",
    "data": "https://plugintrace.com/data/all-in-one-seo-pack.json"
   },
@@ -199,8 +199,8 @@
   {
    "slug": "header-footer-elementor",
    "plugin": "Ultimate Addons for Elementor",
-   "version": "2.9.8",
-   "tested": "20261124",
+   "version": "2.9.9",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/header-footer-elementor/",
    "data": "https://plugintrace.com/data/header-footer-elementor.json"
   },
@@ -223,8 +223,8 @@
   {
    "slug": "sg-ai-studio",
    "plugin": "AI Agent by SiteGround",
-   "version": "2.0.2",
-   "tested": "20261208",
+   "version": "2.0.3",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/sg-ai-studio/",
    "data": "https://plugintrace.com/data/sg-ai-studio.json"
   },
@@ -279,8 +279,8 @@
   {
    "slug": "disable-comments",
    "plugin": "Disable Comments",
-   "version": "2.9.2",
-   "tested": "20261124",
+   "version": "2.9.3",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/disable-comments/",
    "data": "https://plugintrace.com/data/disable-comments.json"
   },
@@ -416,15 +416,15 @@
    "slug": "instagram-feed",
    "plugin": "Smash Balloon Social Photo Feed",
    "version": "",
-   "tested": "20261208",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/instagram-feed/",
    "data": "https://plugintrace.com/data/instagram-feed.json"
   },
   {
    "slug": "ultimate-addons-for-gutenberg",
    "plugin": "Spectra Legacy",
-   "version": "2.20.7",
-   "tested": "20261126",
+   "version": "",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/ultimate-addons-for-gutenberg/",
    "data": "https://plugintrace.com/data/ultimate-addons-for-gutenberg.json"
   },
@@ -447,8 +447,8 @@
   {
    "slug": "wp-fastest-cache",
    "plugin": "WP Fastest Cache",
-   "version": "1.5.5",
-   "tested": "20261125",
+   "version": "1.5.6",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/wp-fastest-cache/",
    "data": "https://plugintrace.com/data/wp-fastest-cache.json"
   },
@@ -480,7 +480,7 @@
    "slug": "polylang",
    "plugin": "Polylang",
    "version": "",
-   "tested": "20261208",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/polylang/",
    "data": "https://plugintrace.com/data/polylang.json"
   },

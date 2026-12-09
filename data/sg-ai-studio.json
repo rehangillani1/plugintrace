@@ -1,8 +1,8 @@
 {
  "slug": "sg-ai-studio",
- "version": "2.0.2",
+ "version": "2.0.3",
  "wordpress": "7.1.5",
- "run": "20261208T012459Z",
+ "run": "20261209T012518Z",
  "method": 2,
  "outbound": [],
  "browser": {

@@ -1,0 +1,40 @@
+[
+ {
+  "version": "4.3.7",
+  "run": "20261126T013336Z",
+  "wordpress": "7.1.5",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 1,
+    "options": 7,
+    "tables": 1
+   },
+   "cache_safe": true
+  }
+ },
+ {
+  "version": "4.4.1",
+  "run": "20261209T133518Z",
+  "wordpress": "7.2",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 1,
+    "options": 6,
+    "tables": 1
+   },
+   "cache_safe": true
+  }
+ }
+]

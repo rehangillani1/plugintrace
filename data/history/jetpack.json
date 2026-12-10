@@ -19,5 +19,26 @@
    },
    "cache_safe": true
   }
+ },
+ {
+  "version": "16.5",
+  "run": "20261210T012007Z",
+  "wordpress": "7.2",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [
+    "jetpack.wordpress.com"
+   ],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 3,
+    "options": 3,
+    "tables": 0
+   },
+   "cache_safe": true
+  }
  }
 ]

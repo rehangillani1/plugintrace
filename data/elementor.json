@@ -1,47 +1,20 @@
 {
  "slug": "elementor",
- "version": "4.4.2",
+ "version": "4.4.3",
  "wordpress": "7.1.5",
- "run": "20261124T191614Z",
+ "run": "20261209T011424Z",
+ "method": 2,
  "outbound": [
-  {
-   "method": "GET",
-   "host": "my.elementor.com",
-   "path": "/api/v2/info/",
-   "count": 3,
-   "phases": [
-    "use",
-    "uninstall"
-   ],
-   "contexts": [
-    "front",
-    "cli"
-   ],
-   "code_at": [
-    "includes/api.php:88"
-   ],
-   "body_keys": [
-    "api_version",
-    "site_key",
-    "site_lang",
-    "status"
-   ],
-   "query_keys": [],
-   "sends": [],
-   "status": [
-    "200"
-   ]
-  },
   {
    "method": "GET",
    "host": "assets.elementor.com",
    "path": "/editor-promotions/v1/theme-builder.json",
    "count": 1,
    "phases": [
-    "use"
+    "activate"
    ],
    "contexts": [
-    "admin"
+    "cli"
    ],
    "code_at": [
     "includes/editor-assets-api.php:158"
@@ -59,15 +32,39 @@
    "path": "/editor-promotions/v1/side-menu.json",
    "count": 1,
    "phases": [
-    "use"
+    "activate"
    ],
    "contexts": [
-    "admin"
+    "cli"
    ],
    "code_at": [
     "includes/editor-assets-api.php:158"
    ],
    "body_keys": [],
+   "query_keys": [],
+   "sends": [],
+   "status": [
+    "200"
+   ]
+  },
+  {
+   "method": "GET",
+   "host": "my.elementor.com",
+   "path": "/api/v2/info/",
+   "count": 1,
+   "phases": [
+    "use"
+   ],
+   "contexts": [
+    "front"
+   ],
+   "code_at": [
+    "includes/api.php:88"
+   ],
+   "body_keys": [
+    "api_version",
+    "site_lang"
+   ],
    "query_keys": [],
    "sends": [],
    "status": [
@@ -191,8 +188,16 @@
    "local_storage": []
   }
  },
- "dns_hosts": [],
- "core_calls_ignored": 43,
+ "dns_hosts": [
+  {
+   "host": "assets.elementor.com",
+   "phases": [
+    "activate"
+   ],
+   "outside_http_api": false
+  }
+ ],
+ "core_calls_ignored": 49,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],
@@ -237,7 +242,6 @@
     "_elementor_onboarding_account_screen_assets",
     "elementor_active_kit",
     "elementor_atomic_widgets_db_version",
-    "elementor_connect_site_key",
     "elementor_events_db_version",
     "elementor_font_display",
     "elementor_global_classes_db_version",

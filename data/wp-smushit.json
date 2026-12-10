@@ -1,0 +1,108 @@
+{
+ "slug": "wp-smushit",
+ "version": "4.4.1",
+ "wordpress": "7.2",
+ "run": "20261209T133518Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [
+    {
+     "host": "fonts.bunny.net",
+     "path": "/css",
+     "type": "stylesheet",
+     "count": 1,
+     "query_keys": [
+      "family"
+     ]
+    },
+    {
+     "host": "fonts.bunny.net",
+     "path": "/roboto/files/roboto-latin-400-normal.woff2",
+     "type": "font",
+     "count": 1,
+     "query_keys": []
+    },
+    {
+     "host": "fonts.bunny.net",
+     "path": "/roboto/files/roboto-latin-700-normal.woff2",
+     "type": "font",
+     "count": 1,
+     "query_keys": []
+    },
+    {
+     "host": "fonts.bunny.net",
+     "path": "/roboto/files/roboto-latin-500-normal.woff2",
+     "type": "font",
+     "count": 1,
+     "query_keys": []
+    },
+    {
+     "host": "fonts.bunny.net",
+     "path": "/roboto/files/roboto-symbols-400-normal.woff2",
+     "type": "font",
+     "count": 1,
+     "query_keys": []
+    }
+   ],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 46,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_smush_dir_images"
+   ],
+   "left_after_uninstall": [
+    "wp_smush_dir_images"
+   ]
+  },
+  "options": {
+   "added": [
+    "wp-smush-settings",
+    "wp-smush-version",
+    "wp_smush_event_times",
+    "wp_smush_global_stats_json",
+    "wp_smush_image_sizes_state",
+    "wp_smush_pre_3_22_site"
+   ],
+   "left_after_uninstall": [
+    "wp-smush-settings",
+    "wp-smush-version",
+    "wp_smush_event_times",
+    "wp_smush_global_stats_json",
+    "wp_smush_image_sizes_state",
+    "wp_smush_pre_3_22_site"
+   ]
+  },
+  "cron": {
+   "added": [
+    "wdev_logger_clear_logs",
+    "wp_smush_daily_cron"
+   ],
+   "left_after_uninstall": [
+    "wdev_logger_clear_logs"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

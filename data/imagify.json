@@ -1,0 +1,81 @@
+{
+ "slug": "imagify",
+ "version": "2.3.5",
+ "wordpress": "7.1.5",
+ "run": "20261126T013629Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 3,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_actionscheduler_actions",
+    "wp_actionscheduler_claims",
+    "wp_actionscheduler_groups",
+    "wp_actionscheduler_logs",
+    "wp_imagify_files",
+    "wp_imagify_folders"
+   ],
+   "left_after_uninstall": [
+    "wp_actionscheduler_actions",
+    "wp_actionscheduler_claims",
+    "wp_actionscheduler_groups",
+    "wp_actionscheduler_logs"
+   ]
+  },
+  "options": {
+   "added": [
+    "action_scheduler_hybrid_store_demarkation",
+    "action_scheduler_lock_async-request-runner",
+    "imagify_data",
+    "imagify_files_db_version",
+    "imagify_folders_db_version",
+    "imagify_settings",
+    "schema-ActionScheduler_LoggerSchema",
+    "schema-ActionScheduler_StoreSchema"
+   ],
+   "left_after_uninstall": [
+    "action_scheduler_hybrid_store_demarkation",
+    "action_scheduler_lock_async-request-runner",
+    "schema-ActionScheduler_LoggerSchema",
+    "schema-ActionScheduler_StoreSchema"
+   ]
+  },
+  "cron": {
+   "added": [
+    "action_scheduler_run_queue",
+    "imagify_rating_event",
+    "imagify_sync_files",
+    "imagify_update_library_size_calculations_event"
+   ],
+   "left_after_uninstall": [
+    "action_scheduler_run_queue",
+    "imagify_sync_files"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

@@ -1,23 +1,23 @@
 {
  "slug": "code-snippets",
- "version": "4.1.1",
+ "version": "4.2.0",
  "wordpress": "7.1.5",
- "run": "20261126T012154Z",
+ "run": "20261208T012207Z",
  "method": 2,
  "outbound": [
   {
    "method": "GET",
-   "host": "codesnippets.pro",
-   "path": "/wp-content/uploads/cs_welcome/cs_welcome.json",
-   "count": 1,
+   "host": "codesnippets.cloud",
+   "path": "/plugin/welcome-content.json",
+   "count": 2,
    "phases": [
-    "use"
+    "activate"
    ],
    "contexts": [
-    "admin"
+    "cli"
    ],
    "code_at": [
-    "php/Client/Welcome_Client.php:243"
+    "php/Client/Welcome_Client.php:253"
    ],
    "body_keys": [],
    "query_keys": [],
@@ -41,7 +41,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 48,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],
@@ -62,13 +62,21 @@
    "added": [
     "code_snippets_cache_version",
     "code_snippets_locked",
+    "code_snippets_process_shortcodes",
+    "code_snippets_public_source",
+    "code_snippets_run_php",
     "code_snippets_settings",
+    "code_snippets_snippet_settings_migrated",
     "code_snippets_version"
    ],
    "left_after_uninstall": [
     "code_snippets_cache_version",
     "code_snippets_locked",
+    "code_snippets_process_shortcodes",
+    "code_snippets_public_source",
+    "code_snippets_run_php",
     "code_snippets_settings",
+    "code_snippets_snippet_settings_migrated",
     "code_snippets_version"
    ]
   },

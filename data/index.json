@@ -15,8 +15,8 @@
   {
    "slug": "elementor",
    "plugin": "Elementor Agent Ready Website Builder",
-   "version": "4.4.2",
-   "tested": "20261124",
+   "version": "4.4.3",
+   "tested": "20261209",
    "report": "https://plugintrace.com/plugins/elementor/",
    "data": "https://plugintrace.com/data/elementor.json"
   },
@@ -127,8 +127,8 @@
   {
    "slug": "jetpack",
    "plugin": "Jetpack",
-   "version": "16.4",
-   "tested": "20261124",
+   "version": "16.5",
+   "tested": "20261210",
    "report": "https://plugintrace.com/plugins/jetpack/",
    "data": "https://plugintrace.com/data/jetpack.json"
   },
@@ -247,8 +247,8 @@
   {
    "slug": "code-snippets",
    "plugin": "Code Snippets",
-   "version": "4.1.1",
-   "tested": "20261126",
+   "version": "4.2.0",
+   "tested": "20261208",
    "report": "https://plugintrace.com/plugins/code-snippets/",
    "data": "https://plugintrace.com/data/code-snippets.json"
   },
@@ -445,6 +445,14 @@
    "data": "https://plugintrace.com/data/svg-support.json"
   },
   {
+   "slug": "wp-reviews-plugin-for-google",
+   "plugin": "Widgets for Google Reviews",
+   "version": "15.1",
+   "tested": "20261201",
+   "report": "https://plugintrace.com/plugins/wp-reviews-plugin-for-google/",
+   "data": "https://plugintrace.com/data/wp-reviews-plugin-for-google.json"
+  },
+  {
    "slug": "wp-fastest-cache",
    "plugin": "WP Fastest Cache",
    "version": "1.5.7",
@@ -459,6 +467,14 @@
    "tested": "20261126",
    "report": "https://plugintrace.com/plugins/wp-multibyte-patch/",
    "data": "https://plugintrace.com/data/wp-multibyte-patch.json"
+  },
+  {
+   "slug": "wp-super-cache",
+   "plugin": "WP Super Cache",
+   "version": "3.1.7",
+   "tested": "20261210",
+   "report": "https://plugintrace.com/plugins/wp-super-cache/",
+   "data": "https://plugintrace.com/data/wp-super-cache.json"
   },
   {
    "slug": "wp-optimize",
@@ -477,12 +493,76 @@
    "data": "https://plugintrace.com/data/google-sitemap-generator.json"
   },
   {
+   "slug": "imagify",
+   "plugin": "Imagify Image Optimization",
+   "version": "2.3.5",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/imagify/",
+   "data": "https://plugintrace.com/data/imagify.json"
+  },
+  {
    "slug": "polylang",
    "plugin": "Polylang",
    "version": "",
    "tested": "20261210",
    "report": "https://plugintrace.com/plugins/polylang/",
    "data": "https://plugintrace.com/data/polylang.json"
+  },
+  {
+   "slug": "redux-framework",
+   "plugin": "Redux Framework",
+   "version": "4.5.19",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/redux-framework/",
+   "data": "https://plugintrace.com/data/redux-framework.json"
+  },
+  {
+   "slug": "wp-smushit",
+   "plugin": "Smush",
+   "version": "4.4.1",
+   "tested": "20261209",
+   "report": "https://plugintrace.com/plugins/wp-smushit/",
+   "data": "https://plugintrace.com/data/wp-smushit.json"
+  },
+  {
+   "slug": "gtranslate",
+   "plugin": "Translate WordPress with GTranslate",
+   "version": "5.0.2",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/gtranslate/",
+   "data": "https://plugintrace.com/data/gtranslate.json"
+  },
+  {
+   "slug": "wpvivid-backuprestore",
+   "plugin": "WPvivid",
+   "version": "0.9.140",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/wpvivid-backuprestore/",
+   "data": "https://plugintrace.com/data/wpvivid-backuprestore.json"
+  },
+  {
+   "slug": "autoptimize",
+   "plugin": "Autoptimize",
+   "version": "3.1.18",
+   "tested": "20261207",
+   "report": "https://plugintrace.com/plugins/autoptimize/",
+   "data": "https://plugintrace.com/data/autoptimize.json"
+  },
+  {
+   "slug": "flamingo",
+   "plugin": "Flamingo",
+   "version": "2.6.4",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/flamingo/",
+   "data": "https://plugintrace.com/data/flamingo.json"
+  },
+  {
+   "slug": "fluentform",
+   "plugin": "Fluent Forms",
+   "version": "6.2.18",
+   "tested": "20261203",
+   "report": "https://plugintrace.com/plugins/fluentform/",
+   "data": "https://plugintrace.com/data/fluentform.json"
   },
   {
    "slug": "wp-statistics",

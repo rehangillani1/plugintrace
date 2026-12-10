@@ -1,0 +1,67 @@
+{
+ "slug": "wpvivid-backuprestore",
+ "version": "0.9.140",
+ "wordpress": "7.1.5",
+ "run": "20261126T013505Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_wpvivid_options"
+   ],
+   "left_after_uninstall": [
+    "wp_wpvivid_options"
+   ]
+  },
+  "options": {
+   "added": [
+    "wpvivid_backup_list",
+    "wpvivid_check_htaccess_rule_free",
+    "wpvivid_common_setting",
+    "wpvivid_compress_setting",
+    "wpvivid_email_setting",
+    "wpvivid_init",
+    "wpvivid_local_setting",
+    "wpvivid_need_review",
+    "wpvivid_options_db_version",
+    "wpvivid_remote_init",
+    "wpvivid_task_list",
+    "wpvivid_upload_setting"
+   ],
+   "left_after_uninstall": [
+    "wpvivid_check_htaccess_rule_free",
+    "wpvivid_options_db_version"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

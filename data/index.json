@@ -103,8 +103,8 @@
   {
    "slug": "wp-mail-smtp",
    "plugin": "WP Mail SMTP by WPForms",
-   "version": "4.10.5",
-   "tested": "20261124",
+   "version": "",
+   "tested": "20261210",
    "report": "https://plugintrace.com/plugins/wp-mail-smtp/",
    "data": "https://plugintrace.com/data/wp-mail-smtp.json"
   },

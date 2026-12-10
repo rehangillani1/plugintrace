@@ -2,7 +2,7 @@
  "slug": "all-in-one-seo-pack",
  "version": "",
  "wordpress": "7.2",
- "run": "20261210T012302Z",
+ "run": "20261210T132555Z",
  "method": 2,
  "outbound": [
   {
@@ -110,7 +110,7 @@
    "query_keys": [],
    "sends": [],
    "status": [
-    "200"
+    "error: cURL error 6: Could not resolve host: cdn.aioseo.com"
    ]
   },
   {

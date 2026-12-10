@@ -2,7 +2,7 @@
  "name": "PluginTrace open data",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "method": "https://plugintrace.com/method/",
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "reports": [
   {
    "slug": "contact-form-7",
@@ -71,8 +71,8 @@
   {
    "slug": "wordfence",
    "plugin": "Wordfence Security",
-   "version": "9.2.0",
-   "tested": "20261203",
+   "version": "9.2.1",
+   "tested": "20261210",
    "report": "https://plugintrace.com/plugins/wordfence/",
    "data": "https://plugintrace.com/data/wordfence.json"
   },
@@ -80,7 +80,7 @@
    "slug": "wpforms-lite",
    "plugin": "WPForms",
    "version": "",
-   "tested": "20261209",
+   "tested": "20261210",
    "report": "https://plugintrace.com/plugins/wpforms-lite/",
    "data": "https://plugintrace.com/data/wpforms-lite.json"
   },
@@ -159,8 +159,8 @@
   {
    "slug": "advanced-custom-fields",
    "plugin": "Advanced Custom Fields (ACF\u00ae)",
-   "version": "6.8.12",
-   "tested": "20261124",
+   "version": "6.8.13",
+   "tested": "20261210",
    "report": "https://plugintrace.com/plugins/advanced-custom-fields/",
    "data": "https://plugintrace.com/data/advanced-custom-fields.json"
   },
@@ -168,7 +168,7 @@
    "slug": "all-in-one-seo-pack",
    "plugin": "All in One SEO",
    "version": "",
-   "tested": "20261209",
+   "tested": "20261210",
    "report": "https://plugintrace.com/plugins/all-in-one-seo-pack/",
    "data": "https://plugintrace.com/data/all-in-one-seo-pack.json"
   },
@@ -416,7 +416,7 @@
    "slug": "instagram-feed",
    "plugin": "Smash Balloon Social Photo Feed",
    "version": "",
-   "tested": "20261209",
+   "tested": "20261210",
    "report": "https://plugintrace.com/plugins/instagram-feed/",
    "data": "https://plugintrace.com/data/instagram-feed.json"
   },
@@ -424,7 +424,7 @@
    "slug": "ultimate-addons-for-gutenberg",
    "plugin": "Spectra Legacy",
    "version": "",
-   "tested": "20261209",
+   "tested": "20261210",
    "report": "https://plugintrace.com/plugins/ultimate-addons-for-gutenberg/",
    "data": "https://plugintrace.com/data/ultimate-addons-for-gutenberg.json"
   },
@@ -447,8 +447,8 @@
   {
    "slug": "wp-fastest-cache",
    "plugin": "WP Fastest Cache",
-   "version": "1.5.6",
-   "tested": "20261209",
+   "version": "1.5.7",
+   "tested": "20261210",
    "report": "https://plugintrace.com/plugins/wp-fastest-cache/",
    "data": "https://plugintrace.com/data/wp-fastest-cache.json"
   },
@@ -480,7 +480,7 @@
    "slug": "polylang",
    "plugin": "Polylang",
    "version": "",
-   "tested": "20261209",
+   "tested": "20261210",
    "report": "https://plugintrace.com/plugins/polylang/",
    "data": "https://plugintrace.com/data/polylang.json"
   },

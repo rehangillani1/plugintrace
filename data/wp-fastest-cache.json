@@ -1,8 +1,8 @@
 {
  "slug": "wp-fastest-cache",
- "version": "1.5.6",
+ "version": "1.5.7",
  "wordpress": "7.2",
- "run": "20261209T133217Z",
+ "run": "20261210T013213Z",
  "method": 2,
  "outbound": [],
  "browser": {

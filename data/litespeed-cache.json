@@ -1,8 +1,9 @@
 {
  "slug": "litespeed-cache",
- "version": "7.9.4",
- "wordpress": "7.1.5",
- "run": "20261124T191826Z",
+ "version": "7.9.5",
+ "wordpress": "7.2",
+ "run": "20261211T012256Z",
+ "method": 2,
  "outbound": [
   {
    "method": "POST",
@@ -16,7 +17,7 @@
     "cli"
    ],
    "code_at": [
-    "src/cloud-request.trait.php:311"
+    "src/cloud-request.trait.php:316"
    ],
    "body_keys": [
     "data[php]",
@@ -94,7 +95,7 @@
    "outside_http_api": false
   }
  ],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 46,
  "self_calls": 1,
  "php": "8.3.37",
  "mail": [],
@@ -113,6 +114,7 @@
   "options": {
    "added": [
     "litespeed.admin_display.messages",
+    "litespeed.admin_display.thirdparty_litespeed_check",
     "litespeed.cloud._summary",
     "litespeed.conf._version",
     "litespeed.conf.api_key",
@@ -185,6 +187,9 @@
     "litespeed.conf.esi-cache_admbar",
     "litespeed.conf.esi-cache_commform",
     "litespeed.conf.esi-nonce",
+    "litespeed.conf.fpo",
+    "litespeed.conf.fpo-cron",
+    "litespeed.conf.fpo-exc",
     "litespeed.conf.guest",
     "litespeed.conf.guest_optm",
     "litespeed.conf.hash",

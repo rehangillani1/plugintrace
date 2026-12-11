@@ -2,7 +2,7 @@
  "name": "PluginTrace open data",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "method": "https://plugintrace.com/method/",
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "reports": [
   {
    "slug": "contact-form-7",
@@ -39,8 +39,8 @@
   {
    "slug": "litespeed-cache",
    "plugin": "LiteSpeed Cache",
-   "version": "7.9.4",
-   "tested": "20261124",
+   "version": "7.9.5",
+   "tested": "20261211",
    "report": "https://plugintrace.com/plugins/litespeed-cache/",
    "data": "https://plugintrace.com/data/litespeed-cache.json"
   },
@@ -80,7 +80,7 @@
    "slug": "wpforms-lite",
    "plugin": "WPForms",
    "version": "",
-   "tested": "20261210",
+   "tested": "20261211",
    "report": "https://plugintrace.com/plugins/wpforms-lite/",
    "data": "https://plugintrace.com/data/wpforms-lite.json"
   },
@@ -104,7 +104,7 @@
    "slug": "wp-mail-smtp",
    "plugin": "WP Mail SMTP by WPForms",
    "version": "",
-   "tested": "20261210",
+   "tested": "20261211",
    "report": "https://plugintrace.com/plugins/wp-mail-smtp/",
    "data": "https://plugintrace.com/data/wp-mail-smtp.json"
   },
@@ -168,7 +168,7 @@
    "slug": "all-in-one-seo-pack",
    "plugin": "All in One SEO",
    "version": "",
-   "tested": "20261210",
+   "tested": "20261211",
    "report": "https://plugintrace.com/plugins/all-in-one-seo-pack/",
    "data": "https://plugintrace.com/data/all-in-one-seo-pack.json"
   },
@@ -416,7 +416,7 @@
    "slug": "instagram-feed",
    "plugin": "Smash Balloon Social Photo Feed",
    "version": "",
-   "tested": "20261210",
+   "tested": "20261211",
    "report": "https://plugintrace.com/plugins/instagram-feed/",
    "data": "https://plugintrace.com/data/instagram-feed.json"
   },
@@ -424,7 +424,7 @@
    "slug": "ultimate-addons-for-gutenberg",
    "plugin": "Spectra Legacy",
    "version": "",
-   "tested": "20261210",
+   "tested": "20261211",
    "report": "https://plugintrace.com/plugins/ultimate-addons-for-gutenberg/",
    "data": "https://plugintrace.com/data/ultimate-addons-for-gutenberg.json"
   },
@@ -504,7 +504,7 @@
    "slug": "polylang",
    "plugin": "Polylang",
    "version": "",
-   "tested": "20261210",
+   "tested": "20261211",
    "report": "https://plugintrace.com/plugins/polylang/",
    "data": "https://plugintrace.com/data/polylang.json"
   },

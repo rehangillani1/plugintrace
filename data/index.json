@@ -335,8 +335,8 @@
   {
    "slug": "limit-login-attempts-reloaded",
    "plugin": "Limit Login Attempts Security",
-   "version": "3.4.12",
-   "tested": "20261208",
+   "version": "3.4.13",
+   "tested": "20261211",
    "report": "https://plugintrace.com/plugins/limit-login-attempts-reloaded/",
    "data": "https://plugintrace.com/data/limit-login-attempts-reloaded.json"
   },

@@ -439,8 +439,8 @@
   {
    "slug": "svg-support",
    "plugin": "SVG Support",
-   "version": "2.6.4",
-   "tested": "20261125",
+   "version": "2.6.5",
+   "tested": "20261212",
    "report": "https://plugintrace.com/plugins/svg-support/",
    "data": "https://plugintrace.com/data/svg-support.json"
   },

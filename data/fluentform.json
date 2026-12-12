@@ -1,8 +1,8 @@
 {
  "slug": "fluentform",
- "version": "6.2.18",
- "wordpress": "7.1.5",
- "run": "20261203T011928Z",
+ "version": "7.0.0",
+ "wordpress": "7.2",
+ "run": "20261212T013720Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 48,
+ "core_calls_ignored": 46,
  "self_calls": 1,
  "php": "8.3.37",
  "mail": [],

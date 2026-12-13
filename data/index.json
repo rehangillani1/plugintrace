@@ -287,8 +287,8 @@
   {
    "slug": "elementskit-lite",
    "plugin": "ElementsKit Elementor Addons",
-   "version": "4.4.0",
-   "tested": "20261208",
+   "version": "4.5.0",
+   "tested": "20261213",
    "report": "https://plugintrace.com/plugins/elementskit-lite/",
    "data": "https://plugintrace.com/data/elementskit-lite.json"
   },
@@ -567,8 +567,8 @@
   {
    "slug": "wp-statistics",
    "plugin": "WP Statistics",
-   "version": "14.17.2",
-   "tested": "20261201",
+   "version": "14.17.3",
+   "tested": "20261213",
    "report": "https://plugintrace.com/plugins/wp-statistics/",
    "data": "https://plugintrace.com/data/wp-statistics.json"
   },

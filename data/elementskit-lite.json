@@ -1,8 +1,8 @@
 {
  "slug": "elementskit-lite",
- "version": "4.4.0",
- "wordpress": "7.1.5",
- "run": "20261208T132930Z",
+ "version": "4.5.0",
+ "wordpress": "7.2",
+ "run": "20261213T132605Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 48,
+ "core_calls_ignored": 46,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

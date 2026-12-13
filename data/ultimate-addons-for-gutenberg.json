@@ -2,7 +2,7 @@
  "slug": "ultimate-addons-for-gutenberg",
  "version": "",
  "wordpress": "7.2",
- "run": "20261212T133340Z",
+ "run": "20261213T013140Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -30,7 +30,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 47,
+ "core_calls_ignored": 46,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

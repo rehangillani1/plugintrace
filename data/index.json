@@ -23,8 +23,8 @@
   {
    "slug": "wordpress-seo",
    "plugin": "Yoast SEO",
-   "version": "29.0",
-   "tested": "20261202",
+   "version": "29.1",
+   "tested": "20261214",
    "report": "https://plugintrace.com/plugins/wordpress-seo/",
    "data": "https://plugintrace.com/data/wordpress-seo.json"
   },
@@ -383,8 +383,8 @@
   {
    "slug": "one-click-demo-import",
    "plugin": "One Click Demo Import",
-   "version": "3.4.1",
-   "tested": "20261126",
+   "version": "3.4.2",
+   "tested": "20261214",
    "report": "https://plugintrace.com/plugins/one-click-demo-import/",
    "data": "https://plugintrace.com/data/one-click-demo-import.json"
   },

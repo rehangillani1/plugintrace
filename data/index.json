@@ -565,6 +565,86 @@
    "data": "https://plugintrace.com/data/fluentform.json"
   },
   {
+   "slug": "smart-slider-3",
+   "plugin": "Smart Slider 3",
+   "version": "3.5.1.43",
+   "tested": "20261211",
+   "report": "https://plugintrace.com/plugins/smart-slider-3/",
+   "data": "https://plugintrace.com/data/smart-slider-3.json"
+  },
+  {
+   "slug": "w3-total-cache",
+   "plugin": "W3 Total Cache",
+   "version": "2.11.1",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/w3-total-cache/",
+   "data": "https://plugintrace.com/data/w3-total-cache.json"
+  },
+  {
+   "slug": "antispam-bee",
+   "plugin": "Antispam Bee",
+   "version": "2.12.0",
+   "tested": "20261211",
+   "report": "https://plugintrace.com/plugins/antispam-bee/",
+   "data": "https://plugintrace.com/data/antispam-bee.json"
+  },
+  {
+   "slug": "breadcrumb-navxt",
+   "plugin": "Breadcrumb NavXT",
+   "version": "7.5.2",
+   "tested": "20261126",
+   "report": "https://plugintrace.com/plugins/breadcrumb-navxt/",
+   "data": "https://plugintrace.com/data/breadcrumb-navxt.json"
+  },
+  {
+   "slug": "fluent-smtp",
+   "plugin": "FluentSMTP",
+   "version": "2.5.0",
+   "tested": "20261207",
+   "report": "https://plugintrace.com/plugins/fluent-smtp/",
+   "data": "https://plugintrace.com/data/fluent-smtp.json"
+  },
+  {
+   "slug": "duracelltomi-google-tag-manager",
+   "plugin": "GTM4WP",
+   "version": "2.1.2",
+   "tested": "20261207",
+   "report": "https://plugintrace.com/plugins/duracelltomi-google-tag-manager/",
+   "data": "https://plugintrace.com/data/duracelltomi-google-tag-manager.json"
+  },
+  {
+   "slug": "creame-whatsapp-me",
+   "plugin": "Joinchat",
+   "version": "6.4.6",
+   "tested": "20261210",
+   "report": "https://plugintrace.com/plugins/creame-whatsapp-me/",
+   "data": "https://plugintrace.com/data/creame-whatsapp-me.json"
+  },
+  {
+   "slug": "better-wp-security",
+   "plugin": "Kadence Security",
+   "version": "10.0.8",
+   "tested": "20261209",
+   "report": "https://plugintrace.com/plugins/better-wp-security/",
+   "data": "https://plugintrace.com/data/better-wp-security.json"
+  },
+  {
+   "slug": "mainwp-child",
+   "plugin": "MainWP Child",
+   "version": "6.5.1",
+   "tested": "20261204",
+   "report": "https://plugintrace.com/plugins/mainwp-child/",
+   "data": "https://plugintrace.com/data/mainwp-child.json"
+  },
+  {
+   "slug": "backuply",
+   "plugin": "Backuply",
+   "version": "1.6.1",
+   "tested": "20261210",
+   "report": "https://plugintrace.com/plugins/backuply/",
+   "data": "https://plugintrace.com/data/backuply.json"
+  },
+  {
    "slug": "wp-statistics",
    "plugin": "WP Statistics",
    "version": "14.17.3",

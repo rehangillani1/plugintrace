@@ -1,0 +1,67 @@
+{
+ "slug": "smart-slider-3",
+ "version": "3.5.1.43",
+ "wordpress": "7.2",
+ "run": "20261211T014103Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 46,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_nextend2_image_storage",
+    "wp_nextend2_section_storage",
+    "wp_nextend2_smartslider3_generators",
+    "wp_nextend2_smartslider3_sliders",
+    "wp_nextend2_smartslider3_sliders_xref",
+    "wp_nextend2_smartslider3_slides"
+   ],
+   "left_after_uninstall": [
+    "wp_nextend2_image_storage",
+    "wp_nextend2_section_storage",
+    "wp_nextend2_smartslider3_generators",
+    "wp_nextend2_smartslider3_sliders",
+    "wp_nextend2_smartslider3_sliders_xref",
+    "wp_nextend2_smartslider3_slides"
+   ]
+  },
+  "options": {
+   "added": [
+    "n2_ss3_version",
+    "widget_smartslider3"
+   ],
+   "left_after_uninstall": [
+    "n2_ss3_version",
+    "widget_smartslider3"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

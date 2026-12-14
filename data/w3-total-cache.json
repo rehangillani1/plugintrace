@@ -1,0 +1,65 @@
+{
+ "slug": "w3-total-cache",
+ "version": "2.11.1",
+ "wordpress": "7.1.5",
+ "run": "20261126T132451Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "w3tc_extensions_hooks",
+    "w3tc_install_date",
+    "w3tc_pgcache_prime_generation",
+    "w3tc_pgcache_prime_offset",
+    "w3tc_pgcache_prime_settings",
+    "w3tc_post_update_admin_tasks_ran_versions",
+    "w3tc_post_update_generic_tasks_ran_versions",
+    "w3tc_state"
+   ],
+   "left_after_uninstall": [
+    "w3tc_extensions_hooks",
+    "w3tc_install_date",
+    "w3tc_pgcache_prime_generation",
+    "w3tc_pgcache_prime_offset",
+    "w3tc_pgcache_prime_settings",
+    "w3tc_post_update_admin_tasks_ran_versions",
+    "w3tc_post_update_generic_tasks_ran_versions",
+    "w3tc_state"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

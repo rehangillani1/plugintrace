@@ -1,0 +1,79 @@
+{
+ "slug": "better-wp-security",
+ "version": "10.0.8",
+ "wordpress": "7.1.5",
+ "run": "20261209T013112Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 48,
+ "self_calls": 1,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_itsec_bans",
+    "wp_itsec_dashboard_events",
+    "wp_itsec_dashboard_lockouts",
+    "wp_itsec_distributed_storage",
+    "wp_itsec_fingerprints",
+    "wp_itsec_firewall_rules",
+    "wp_itsec_geolocation_cache",
+    "wp_itsec_lockouts",
+    "wp_itsec_logs",
+    "wp_itsec_mutexes",
+    "wp_itsec_opaque_tokens",
+    "wp_itsec_temp",
+    "wp_itsec_user_groups",
+    "wp_itsec_vulnerabilities"
+   ],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "itsec-storage",
+    "itsec_cron",
+    "itsec_temp_whitelist_ip",
+    "itsec_user_encryption_test",
+    "stellarwp_telemetry",
+    "stellarwp_telemetry_last_send",
+    "stellarwp_telemetry_solid-security_show_optin"
+   ],
+   "left_after_uninstall": [
+    "itsec_user_encryption_test",
+    "stellarwp_telemetry",
+    "stellarwp_telemetry_last_send"
+   ]
+  },
+  "cron": {
+   "added": [
+    "itsec_cron",
+    "itsec_cron_test"
+   ],
+   "left_after_uninstall": [
+    "itsec_cron_test"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

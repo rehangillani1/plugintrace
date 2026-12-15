@@ -1,8 +1,8 @@
 {
  "slug": "advanced-custom-fields",
- "version": "6.8.13",
+ "version": "6.8.13.1",
  "wordpress": "7.2",
- "run": "20261210T012139Z",
+ "run": "20261215T012738Z",
  "method": 2,
  "outbound": [],
  "browser": {

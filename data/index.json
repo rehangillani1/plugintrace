@@ -511,8 +511,8 @@
   {
    "slug": "redux-framework",
    "plugin": "Redux Framework",
-   "version": "4.5.19",
-   "tested": "20261126",
+   "version": "4.5.20",
+   "tested": "20261215",
    "report": "https://plugintrace.com/plugins/redux-framework/",
    "data": "https://plugintrace.com/data/redux-framework.json"
   },
@@ -551,8 +551,8 @@
   {
    "slug": "flamingo",
    "plugin": "Flamingo",
-   "version": "2.6.4",
-   "tested": "20261126",
+   "version": "2.7.0",
+   "tested": "20261215",
    "report": "https://plugintrace.com/plugins/flamingo/",
    "data": "https://plugintrace.com/data/flamingo.json"
   },

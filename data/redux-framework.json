@@ -1,8 +1,8 @@
 {
  "slug": "redux-framework",
- "version": "4.5.19",
- "wordpress": "7.1.5",
- "run": "20261126T013917Z",
+ "version": "4.5.20",
+ "wordpress": "7.2",
+ "run": "20261215T133443Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 46,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

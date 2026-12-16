@@ -1,8 +1,8 @@
 {
  "slug": "flamingo",
- "version": "2.6.4",
- "wordpress": "7.1.5",
- "run": "20261126T014347Z",
+ "version": "2.7.0",
+ "wordpress": "7.2",
+ "run": "20261215T133317Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 46,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

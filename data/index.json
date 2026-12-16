@@ -119,8 +119,8 @@
   {
    "slug": "hostinger",
    "plugin": "Hostinger Tools",
-   "version": "3.0.85",
-   "tested": "20261208",
+   "version": "3.0.86",
+   "tested": "20261216",
    "report": "https://plugintrace.com/plugins/hostinger/",
    "data": "https://plugintrace.com/data/hostinger.json"
   },
@@ -375,8 +375,8 @@
   {
    "slug": "mailchimp-for-wp",
    "plugin": "MC4WP",
-   "version": "4.15.0",
-   "tested": "20261124",
+   "version": "4.15.1",
+   "tested": "20261216",
    "report": "https://plugintrace.com/plugins/mailchimp-for-wp/",
    "data": "https://plugintrace.com/data/mailchimp-for-wp.json"
   },

@@ -1,0 +1,140 @@
+{
+ "slug": "forminator",
+ "version": "1.59.0",
+ "wordpress": "7.2",
+ "run": "20261214T133420Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [
+    {
+     "host": "fonts.bunny.net",
+     "path": "/css",
+     "type": "stylesheet",
+     "count": 5,
+     "query_keys": [
+      "family",
+      "ver"
+     ]
+    },
+    {
+     "host": "fonts.bunny.net",
+     "path": "/roboto/files/roboto-latin-400-normal.woff2",
+     "type": "font",
+     "count": 2,
+     "query_keys": []
+    },
+    {
+     "host": "fonts.bunny.net",
+     "path": "/roboto/files/roboto-latin-700-normal.woff2",
+     "type": "font",
+     "count": 2,
+     "query_keys": []
+    },
+    {
+     "host": "fonts.bunny.net",
+     "path": "/roboto/files/roboto-latin-500-normal.woff2",
+     "type": "font",
+     "count": 2,
+     "query_keys": []
+    },
+    {
+     "host": "fonts.bunny.net",
+     "path": "/roboto/files/roboto-latin-400-italic.woff2",
+     "type": "font",
+     "count": 1,
+     "query_keys": []
+    }
+   ],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 46,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_actionscheduler_actions",
+    "wp_actionscheduler_claims",
+    "wp_actionscheduler_groups",
+    "wp_actionscheduler_logs",
+    "wp_frmt_form_entry",
+    "wp_frmt_form_entry_meta",
+    "wp_frmt_form_reports",
+    "wp_frmt_form_views"
+   ],
+   "left_after_uninstall": [
+    "wp_actionscheduler_actions",
+    "wp_actionscheduler_claims",
+    "wp_actionscheduler_groups",
+    "wp_actionscheduler_logs",
+    "wp_frmt_form_entry",
+    "wp_frmt_form_entry_meta",
+    "wp_frmt_form_reports",
+    "wp_frmt_form_views"
+   ]
+  },
+  "options": {
+   "added": [
+    "action_scheduler_hybrid_store_demarkation",
+    "action_scheduler_lock_async-request-runner",
+    "forminator_action_scheduler_db_updated",
+    "forminator_appearance_presets",
+    "forminator_default_report_entry",
+    "forminator_first_activation_date",
+    "forminator_free_install_date",
+    "forminator_last_activation_date",
+    "forminator_status_migration_done",
+    "forminator_stripe_webhook_valid",
+    "forminator_version",
+    "schema-ActionScheduler_LoggerSchema",
+    "schema-ActionScheduler_StoreSchema",
+    "widget_forminator_widget",
+    "wpmudev_recommended_plugins_registered"
+   ],
+   "left_after_uninstall": [
+    "action_scheduler_hybrid_store_demarkation",
+    "action_scheduler_lock_async-request-runner",
+    "forminator_action_scheduler_db_updated",
+    "forminator_appearance_presets",
+    "forminator_default_report_entry",
+    "forminator_first_activation_date",
+    "forminator_free_install_date",
+    "forminator_last_activation_date",
+    "forminator_status_migration_done",
+    "forminator_stripe_webhook_valid",
+    "forminator_version",
+    "schema-ActionScheduler_LoggerSchema",
+    "schema-ActionScheduler_StoreSchema",
+    "widget_forminator_widget",
+    "wpmudev_recommended_plugins_registered"
+   ]
+  },
+  "cron": {
+   "added": [
+    "action_scheduler_run_queue"
+   ],
+   "left_after_uninstall": [
+    "action_scheduler_run_queue"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

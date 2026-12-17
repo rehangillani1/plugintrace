@@ -319,8 +319,8 @@
   {
    "slug": "hostinger-reach",
    "plugin": "Hostinger Reach",
-   "version": "1.8.14",
-   "tested": "20261208",
+   "version": "1.8.15",
+   "tested": "20261216",
    "report": "https://plugintrace.com/plugins/hostinger-reach/",
    "data": "https://plugintrace.com/data/hostinger-reach.json"
   },
@@ -559,8 +559,8 @@
   {
    "slug": "fluentform",
    "plugin": "Fluent Forms",
-   "version": "7.0.0",
-   "tested": "20261212",
+   "version": "7.0.1",
+   "tested": "20261216",
    "report": "https://plugintrace.com/plugins/fluentform/",
    "data": "https://plugintrace.com/data/fluentform.json"
   },
@@ -643,6 +643,86 @@
    "tested": "20261210",
    "report": "https://plugintrace.com/plugins/backuply/",
    "data": "https://plugintrace.com/data/backuply.json"
+  },
+  {
+   "slug": "click-to-chat-for-whatsapp",
+   "plugin": "Click to Chat",
+   "version": "4.48",
+   "tested": "20261202",
+   "report": "https://plugintrace.com/plugins/click-to-chat-for-whatsapp/",
+   "data": "https://plugintrace.com/data/click-to-chat-for-whatsapp.json"
+  },
+  {
+   "slug": "contact-form-cfdb7",
+   "plugin": "Database Addon for Contact Form 7",
+   "version": "1.4.5",
+   "tested": "20261209",
+   "report": "https://plugintrace.com/plugins/contact-form-cfdb7/",
+   "data": "https://plugintrace.com/data/contact-form-cfdb7.json"
+  },
+  {
+   "slug": "easy-table-of-contents",
+   "plugin": "Easy Table of Contents",
+   "version": "2.0.91",
+   "tested": "20261127",
+   "report": "https://plugintrace.com/plugins/easy-table-of-contents/",
+   "data": "https://plugintrace.com/data/easy-table-of-contents.json"
+  },
+  {
+   "slug": "enable-media-replace",
+   "plugin": "Enable Media Replace",
+   "version": "5.0.1",
+   "tested": "20261210",
+   "report": "https://plugintrace.com/plugins/enable-media-replace/",
+   "data": "https://plugintrace.com/data/enable-media-replace.json"
+  },
+  {
+   "slug": "forminator",
+   "plugin": "Forminator Forms",
+   "version": "1.59.0",
+   "tested": "20261214",
+   "report": "https://plugintrace.com/plugins/forminator/",
+   "data": "https://plugintrace.com/data/forminator.json"
+  },
+  {
+   "slug": "header-footer-code-manager",
+   "plugin": "Header Footer Code Manager",
+   "version": "1.1.47",
+   "tested": "20261128",
+   "report": "https://plugintrace.com/plugins/header-footer-code-manager/",
+   "data": "https://plugintrace.com/data/header-footer-code-manager.json"
+  },
+  {
+   "slug": "kadence-blocks",
+   "plugin": "Kadence Blocks",
+   "version": "3.9.4",
+   "tested": "20261215",
+   "report": "https://plugintrace.com/plugins/kadence-blocks/",
+   "data": "https://plugintrace.com/data/kadence-blocks.json"
+  },
+  {
+   "slug": "popup-maker",
+   "plugin": "Popup Maker",
+   "version": "1.25.0",
+   "tested": "20261127",
+   "report": "https://plugintrace.com/plugins/popup-maker/",
+   "data": "https://plugintrace.com/data/popup-maker.json"
+  },
+  {
+   "slug": "post-types-order",
+   "plugin": "Post Types Order",
+   "version": "2.6.2",
+   "tested": "20261204",
+   "report": "https://plugintrace.com/plugins/post-types-order/",
+   "data": "https://plugintrace.com/data/post-types-order.json"
+  },
+  {
+   "slug": "custom-css-js",
+   "plugin": "Simple Custom CSS and JS",
+   "version": "3.56",
+   "tested": "20261206",
+   "report": "https://plugintrace.com/plugins/custom-css-js/",
+   "data": "https://plugintrace.com/data/custom-css-js.json"
   },
   {
    "slug": "wp-statistics",

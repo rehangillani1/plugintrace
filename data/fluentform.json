@@ -1,8 +1,8 @@
 {
  "slug": "fluentform",
- "version": "7.0.0",
+ "version": "7.0.1",
  "wordpress": "7.2",
- "run": "20261212T013720Z",
+ "run": "20261216T014146Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -69,7 +69,6 @@
     "fluentform_entry_details_migrated",
     "fluentform_global_modules_status",
     "fluentform_scheduled_actions_migrated",
-    "fluentform_transactions_indexes_added",
     "schema-ActionScheduler_LoggerSchema",
     "schema-ActionScheduler_StoreSchema",
     "widget_fluentform_widget"
@@ -84,7 +83,6 @@
     "fluentform_entry_details_migrated",
     "fluentform_global_modules_status",
     "fluentform_scheduled_actions_migrated",
-    "fluentform_transactions_indexes_added",
     "schema-ActionScheduler_LoggerSchema",
     "schema-ActionScheduler_StoreSchema",
     "widget_fluentform_widget"

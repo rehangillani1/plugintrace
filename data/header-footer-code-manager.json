@@ -1,0 +1,52 @@
+{
+ "slug": "header-footer-code-manager",
+ "version": "1.1.47",
+ "wordpress": "7.1.5",
+ "run": "20261128T012817Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_hfcm_scripts"
+   ],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "hfcm_activation_date",
+    "hfcm_db_version"
+   ],
+   "left_after_uninstall": []
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

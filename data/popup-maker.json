@@ -1,0 +1,91 @@
+{
+ "slug": "popup-maker",
+ "version": "1.25.0",
+ "wordpress": "7.1.5",
+ "run": "20261127T012958Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 2,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "_pum_installed",
+    "_pum_installed_themes",
+    "_pum_writeable_notice_dismissed",
+    "popmake_settings",
+    "popup_maker_data_versioning",
+    "popup_maker_version_info",
+    "pum-has-cached-css",
+    "pum-has-cached-js",
+    "pum_block_editor_migration_handled",
+    "pum_completed_upgrades",
+    "pum_db_ver",
+    "pum_example_popups_installed",
+    "pum_feature_announcements_cache_index",
+    "pum_files_writeable",
+    "pum_gutenberg_legacy_choice",
+    "pum_privacy_cookie_list",
+    "pum_reviews_installed_on",
+    "pum_seen_welcome"
+   ],
+   "left_after_uninstall": [
+    "_pum_installed",
+    "_pum_installed_themes",
+    "_pum_writeable_notice_dismissed",
+    "popmake_settings",
+    "popup_maker_data_versioning",
+    "popup_maker_version_info",
+    "pum-has-cached-css",
+    "pum-has-cached-js",
+    "pum_block_editor_migration_handled",
+    "pum_completed_upgrades",
+    "pum_db_ver",
+    "pum_example_popups_installed",
+    "pum_feature_announcements_cache_index",
+    "pum_files_writeable",
+    "pum_gutenberg_legacy_choice",
+    "pum_privacy_cookie_list",
+    "pum_reviews_installed_on",
+    "pum_seen_welcome"
+   ]
+  },
+  "cron": {
+   "added": [
+    "pum_daily_scheduled_events",
+    "pum_weekly_scheduled_events"
+   ],
+   "left_after_uninstall": [
+    "pum_daily_scheduled_events",
+    "pum_weekly_scheduled_events"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

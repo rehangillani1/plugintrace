@@ -1,0 +1,80 @@
+{
+ "slug": "kadence-blocks",
+ "version": "3.9.4",
+ "wordpress": "7.2",
+ "run": "20261215T014346Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 46,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_kb_design_tokens",
+    "wp_kb_design_tokens_history",
+    "wp_kb_optimizer",
+    "wp_kb_optimizer_viewport_hashes"
+   ],
+   "left_after_uninstall": [
+    "wp_kb_design_tokens",
+    "wp_kb_design_tokens_history",
+    "wp_kb_optimizer",
+    "wp_kb_optimizer_viewport_hashes"
+   ]
+  },
+  "options": {
+   "added": [
+    "kadence_blocks_colors",
+    "kadence_blocks_design_tokens_palette_sync",
+    "kadence_blocks_schema_version",
+    "kadenceblocks_data_settings",
+    "stellar_schema_version_design_tokens",
+    "stellar_schema_version_design_tokens_history",
+    "stellar_schema_version_optimizer",
+    "stellar_schema_version_viewport_hashes",
+    "stellarwp_telemetry",
+    "stellarwp_telemetry_kadence-blocks_show_optin",
+    "stellarwp_telemetry_last_send"
+   ],
+   "left_after_uninstall": [
+    "kadence_blocks_colors",
+    "kadence_blocks_design_tokens_palette_sync",
+    "kadence_blocks_schema_version",
+    "kadenceblocks_data_settings",
+    "stellar_schema_version_design_tokens",
+    "stellar_schema_version_design_tokens_history",
+    "stellar_schema_version_optimizer",
+    "stellar_schema_version_viewport_hashes",
+    "stellarwp_telemetry",
+    "stellarwp_telemetry_last_send"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

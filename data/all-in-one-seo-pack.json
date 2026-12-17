@@ -2,7 +2,7 @@
  "slug": "all-in-one-seo-pack",
  "version": "",
  "wordpress": "7.2",
- "run": "20261217T012251Z",
+ "run": "20261217T132351Z",
  "method": 2,
  "outbound": [
   {
@@ -110,7 +110,7 @@
    "query_keys": [],
    "sends": [],
    "status": [
-    "404"
+    "200"
    ]
   },
   {

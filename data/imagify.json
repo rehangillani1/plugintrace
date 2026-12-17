@@ -1,8 +1,8 @@
 {
  "slug": "imagify",
- "version": "2.3.5",
- "wordpress": "7.1.5",
- "run": "20261126T013629Z",
+ "version": "2.3.6",
+ "wordpress": "7.2",
+ "run": "20261217T013312Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 47,
  "self_calls": 3,
  "php": "8.3.37",
  "mail": [],
@@ -48,6 +48,8 @@
    "added": [
     "action_scheduler_hybrid_store_demarkation",
     "action_scheduler_lock_async-request-runner",
+    "imagify_backup_rules_check",
+    "imagify_backup_storage",
     "imagify_data",
     "imagify_files_db_version",
     "imagify_folders_db_version",

@@ -17,5 +17,24 @@
    },
    "cache_safe": true
   }
+ },
+ {
+  "version": "2.3.6",
+  "run": "20261217T013312Z",
+  "wordpress": "7.2",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 2,
+    "options": 4,
+    "tables": 4
+   },
+   "cache_safe": true
+  }
  }
 ]

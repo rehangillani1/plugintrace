@@ -2,7 +2,7 @@
  "name": "PluginTrace open data",
  "license": "https://creativecommons.org/licenses/by/4.0/",
  "method": "https://plugintrace.com/method/",
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "reports": [
   {
    "slug": "contact-form-7",
@@ -80,7 +80,7 @@
    "slug": "wpforms-lite",
    "plugin": "WPForms",
    "version": "",
-   "tested": "20261217",
+   "tested": "20261218",
    "report": "https://plugintrace.com/plugins/wpforms-lite/",
    "data": "https://plugintrace.com/data/wpforms-lite.json"
   },
@@ -104,7 +104,7 @@
    "slug": "wp-mail-smtp",
    "plugin": "WP Mail SMTP by WPForms",
    "version": "",
-   "tested": "20261217",
+   "tested": "20261218",
    "report": "https://plugintrace.com/plugins/wp-mail-smtp/",
    "data": "https://plugintrace.com/data/wp-mail-smtp.json"
   },
@@ -168,7 +168,7 @@
    "slug": "all-in-one-seo-pack",
    "plugin": "All in One SEO",
    "version": "",
-   "tested": "20261217",
+   "tested": "20261218",
    "report": "https://plugintrace.com/plugins/all-in-one-seo-pack/",
    "data": "https://plugintrace.com/data/all-in-one-seo-pack.json"
   },
@@ -424,7 +424,7 @@
    "slug": "ultimate-addons-for-gutenberg",
    "plugin": "Spectra Legacy",
    "version": "",
-   "tested": "20261217",
+   "tested": "20261218",
    "report": "https://plugintrace.com/plugins/ultimate-addons-for-gutenberg/",
    "data": "https://plugintrace.com/data/ultimate-addons-for-gutenberg.json"
   },
@@ -504,7 +504,7 @@
    "slug": "polylang",
    "plugin": "Polylang",
    "version": "",
-   "tested": "20261217",
+   "tested": "20261218",
    "report": "https://plugintrace.com/plugins/polylang/",
    "data": "https://plugintrace.com/data/polylang.json"
   },
@@ -623,8 +623,8 @@
   {
    "slug": "better-wp-security",
    "plugin": "Kadence Security",
-   "version": "10.0.9",
-   "tested": "20261215",
+   "version": "10.0.10",
+   "tested": "20261218",
    "report": "https://plugintrace.com/plugins/better-wp-security/",
    "data": "https://plugintrace.com/data/better-wp-security.json"
   },
@@ -695,8 +695,8 @@
   {
    "slug": "kadence-blocks",
    "plugin": "Kadence Blocks",
-   "version": "3.9.4",
-   "tested": "20261215",
+   "version": "3.9.5",
+   "tested": "20261218",
    "report": "https://plugintrace.com/plugins/kadence-blocks/",
    "data": "https://plugintrace.com/data/kadence-blocks.json"
   },

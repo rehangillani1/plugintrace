@@ -1,8 +1,8 @@
 {
  "slug": "better-wp-security",
- "version": "10.0.9",
+ "version": "10.0.10",
  "wordpress": "7.2",
- "run": "20261215T014054Z",
+ "run": "20261218T013713Z",
  "method": 2,
  "outbound": [],
  "browser": {

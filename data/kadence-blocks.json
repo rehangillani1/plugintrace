@@ -1,8 +1,8 @@
 {
  "slug": "kadence-blocks",
- "version": "3.9.4",
+ "version": "3.9.5",
  "wordpress": "7.2",
- "run": "20261215T014346Z",
+ "run": "20261218T014009Z",
  "method": 2,
  "outbound": [],
  "browser": {

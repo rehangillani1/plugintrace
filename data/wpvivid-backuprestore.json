@@ -1,8 +1,8 @@
 {
  "slug": "wpvivid-backuprestore",
- "version": "0.9.140",
- "wordpress": "7.1.5",
- "run": "20261126T013505Z",
+ "version": "0.9.141",
+ "wordpress": "7.2",
+ "run": "20261221T013145Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 46,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],
@@ -45,10 +45,8 @@
     "wpvivid_email_setting",
     "wpvivid_init",
     "wpvivid_local_setting",
-    "wpvivid_need_review",
     "wpvivid_options_db_version",
     "wpvivid_remote_init",
-    "wpvivid_task_list",
     "wpvivid_upload_setting"
    ],
    "left_after_uninstall": [

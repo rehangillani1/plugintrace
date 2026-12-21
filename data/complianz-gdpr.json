@@ -1,8 +1,8 @@
 {
  "slug": "complianz-gdpr",
- "version": "7.5.9",
- "wordpress": "7.1.5",
- "run": "20261127T011948Z",
+ "version": "7.5.10",
+ "wordpress": "7.2",
+ "run": "20261221T133015Z",
  "method": 2,
  "outbound": [
   {
@@ -44,7 +44,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 47,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

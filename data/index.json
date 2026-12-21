@@ -255,8 +255,8 @@
   {
    "slug": "complianz-gdpr",
    "plugin": "Complianz GDPR/CCPA Cookie Consent Banner",
-   "version": "7.5.9",
-   "tested": "20261127",
+   "version": "7.5.10",
+   "tested": "20261221",
    "report": "https://plugintrace.com/plugins/complianz-gdpr/",
    "data": "https://plugintrace.com/data/complianz-gdpr.json"
   },
@@ -287,8 +287,8 @@
   {
    "slug": "elementskit-lite",
    "plugin": "ElementsKit Elementor Addons",
-   "version": "4.5.0",
-   "tested": "20261213",
+   "version": "4.6.0",
+   "tested": "20261221",
    "report": "https://plugintrace.com/plugins/elementskit-lite/",
    "data": "https://plugintrace.com/data/elementskit-lite.json"
   },

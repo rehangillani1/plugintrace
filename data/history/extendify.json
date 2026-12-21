@@ -1,0 +1,65 @@
+[
+ {
+  "version": "3.3.4",
+  "run": "20261204T013722Z",
+  "wordpress": "7.1.5",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [
+    "dashboard.extendify.com"
+   ],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 0,
+    "options": 5,
+    "tables": 0
+   },
+   "cache_safe": true
+  }
+ },
+ {
+  "version": "3.3.5",
+  "run": "20261209T013736Z",
+  "wordpress": "7.1.5",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [
+    "dashboard.extendify.com"
+   ],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 0,
+    "options": 5,
+    "tables": 0
+   },
+   "cache_safe": true
+  }
+ },
+ {
+  "version": "3.3.6",
+  "run": "20261218T014734Z",
+  "wordpress": "7.2",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [
+    "dashboard.extendify.com"
+   ],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 0,
+    "options": 5,
+    "tables": 0
+   },
+   "cache_safe": true
+  }
+ }
+]

@@ -295,8 +295,8 @@
   {
    "slug": "essential-addons-for-elementor-lite",
    "plugin": "Essential Addons for Elementor",
-   "version": "6.8.12",
-   "tested": "20261207",
+   "version": "6.8.13",
+   "tested": "20261217",
    "report": "https://plugintrace.com/plugins/essential-addons-for-elementor-lite/",
    "data": "https://plugintrace.com/data/essential-addons-for-elementor-lite.json"
   },
@@ -717,12 +717,92 @@
    "data": "https://plugintrace.com/data/post-types-order.json"
   },
   {
+   "slug": "premium-addons-for-elementor",
+   "plugin": "Premium Addons for Elementor",
+   "version": "4.11.129",
+   "tested": "20261217",
+   "report": "https://plugintrace.com/plugins/premium-addons-for-elementor/",
+   "data": "https://plugintrace.com/data/premium-addons-for-elementor.json"
+  },
+  {
    "slug": "custom-css-js",
    "plugin": "Simple Custom CSS and JS",
    "version": "3.56",
    "tested": "20261206",
    "report": "https://plugintrace.com/plugins/custom-css-js/",
    "data": "https://plugintrace.com/data/custom-css-js.json"
+  },
+  {
+   "slug": "user-role-editor",
+   "plugin": "User Role Editor",
+   "version": "4.68",
+   "tested": "20261130",
+   "report": "https://plugintrace.com/plugins/user-role-editor/",
+   "data": "https://plugintrace.com/data/user-role-editor.json"
+  },
+  {
+   "slug": "pojo-accessibility",
+   "plugin": "Ally",
+   "version": "4.1.5",
+   "tested": "20261206",
+   "report": "https://plugintrace.com/plugins/pojo-accessibility/",
+   "data": "https://plugintrace.com/data/pojo-accessibility.json"
+  },
+  {
+   "slug": "disable-gutenberg",
+   "plugin": "Disable Gutenberg",
+   "version": "3.4",
+   "tested": "20261128",
+   "report": "https://plugintrace.com/plugins/disable-gutenberg/",
+   "data": "https://plugintrace.com/data/disable-gutenberg.json"
+  },
+  {
+   "slug": "extendify",
+   "plugin": "Extendify",
+   "version": "3.3.6",
+   "tested": "20261218",
+   "report": "https://plugintrace.com/plugins/extendify/",
+   "data": "https://plugintrace.com/data/extendify.json"
+  },
+  {
+   "slug": "gosmtp",
+   "plugin": "GoSMTP",
+   "version": "1.2.5",
+   "tested": "20261128",
+   "report": "https://plugintrace.com/plugins/gosmtp/",
+   "data": "https://plugintrace.com/data/gosmtp.json"
+  },
+  {
+   "slug": "mailpoet",
+   "plugin": "MailPoet",
+   "version": "5.48.0",
+   "tested": "20261209",
+   "report": "https://plugintrace.com/plugins/mailpoet/",
+   "data": "https://plugintrace.com/data/mailpoet.json"
+  },
+  {
+   "slug": "meta-box",
+   "plugin": "Meta Box",
+   "version": "5.15.7",
+   "tested": "20261208",
+   "report": "https://plugintrace.com/plugins/meta-box/",
+   "data": "https://plugintrace.com/data/meta-box.json"
+  },
+  {
+   "slug": "metform",
+   "plugin": "MetForm",
+   "version": "4.4.0",
+   "tested": "20261220",
+   "report": "https://plugintrace.com/plugins/metform/",
+   "data": "https://plugintrace.com/data/metform.json"
+  },
+  {
+   "slug": "ninja-forms",
+   "plugin": "Ninja Forms",
+   "version": "3.16.3",
+   "tested": "20261214",
+   "report": "https://plugintrace.com/plugins/ninja-forms/",
+   "data": "https://plugintrace.com/data/ninja-forms.json"
   },
   {
    "slug": "wp-statistics",

@@ -1,0 +1,65 @@
+[
+ {
+  "version": "5.46.0",
+  "run": "20261128T015236Z",
+  "wordpress": "7.1.5",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [
+    "bridge.mailpoet.com"
+   ],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 1,
+    "options": 6,
+    "tables": 44
+   },
+   "cache_safe": true
+  }
+ },
+ {
+  "version": "5.47.0",
+  "run": "20261202T012431Z",
+  "wordpress": "7.1.5",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [
+    "bridge.mailpoet.com"
+   ],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 1,
+    "options": 6,
+    "tables": 44
+   },
+   "cache_safe": true
+  }
+ },
+ {
+  "version": "5.48.0",
+  "run": "20261209T134248Z",
+  "wordpress": "7.2",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [
+    "bridge.mailpoet.com"
+   ],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 1,
+    "options": 6,
+    "tables": 44
+   },
+   "cache_safe": true
+  }
+ }
+]

@@ -295,8 +295,8 @@
   {
    "slug": "essential-addons-for-elementor-lite",
    "plugin": "Essential Addons for Elementor",
-   "version": "6.8.13",
-   "tested": "20261217",
+   "version": "6.8.14",
+   "tested": "20261222",
    "report": "https://plugintrace.com/plugins/essential-addons-for-elementor-lite/",
    "data": "https://plugintrace.com/data/essential-addons-for-elementor-lite.json"
   },
@@ -319,8 +319,8 @@
   {
    "slug": "hostinger-reach",
    "plugin": "Hostinger Reach",
-   "version": "1.8.15",
-   "tested": "20261216",
+   "version": "1.8.16",
+   "tested": "20261222",
    "report": "https://plugintrace.com/plugins/hostinger-reach/",
    "data": "https://plugintrace.com/data/hostinger-reach.json"
   },

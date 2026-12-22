@@ -1,8 +1,8 @@
 {
  "slug": "hostinger-reach",
- "version": "1.8.15",
+ "version": "1.8.16",
  "wordpress": "7.2",
- "run": "20261216T133029Z",
+ "run": "20261222T132551Z",
  "method": 2,
  "outbound": [],
  "browser": {

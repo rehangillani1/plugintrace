@@ -1,8 +1,8 @@
 {
  "slug": "jetpack",
- "version": "16.5",
+ "version": "16.5.2",
  "wordpress": "7.2",
- "run": "20261210T012007Z",
+ "run": "20261222T012526Z",
  "method": 2,
  "outbound": [
   {
@@ -17,7 +17,7 @@
     "cli"
    ],
    "code_at": [
-    "jetpack_vendor/automattic/jetpack-connection/src/class-client.php:405",
+    "jetpack_vendor/automattic/jetpack-connection/src/class-client.php:388",
     "jetpack_vendor/automattic/jetpack-connection/src/class-heartbeat.php:278"
    ],
    "body_keys": [],

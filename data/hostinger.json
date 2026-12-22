@@ -1,8 +1,8 @@
 {
  "slug": "hostinger",
- "version": "3.0.87",
+ "version": "3.0.88",
  "wordpress": "7.2",
- "run": "20261217T012123Z",
+ "run": "20261222T012403Z",
  "method": 2,
  "outbound": [],
  "browser": {

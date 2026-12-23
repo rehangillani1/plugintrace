@@ -1,8 +1,8 @@
 {
  "slug": "jetpack",
- "version": "16.5.2",
+ "version": "16.5.3",
  "wordpress": "7.2",
- "run": "20261222T012526Z",
+ "run": "20261223T012323Z",
  "method": 2,
  "outbound": [
   {

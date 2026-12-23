@@ -1,8 +1,8 @@
 {
  "slug": "extendify",
- "version": "3.3.6",
+ "version": "3.3.7",
  "wordpress": "7.2",
- "run": "20261218T014734Z",
+ "run": "20261223T014659Z",
  "method": 2,
  "outbound": [
   {
@@ -40,7 +40,7 @@
    "third_party": [],
    "cookies": [],
    "local_storage": [
-    "extendify-unsplash-images-ba6412aa-fc15-46fb-8a96-a4a771d300cc"
+    "extendify-unsplash-images-aeab8368-1cab-43be-a814-9ccbc22f3e90"
    ]
   }
  },

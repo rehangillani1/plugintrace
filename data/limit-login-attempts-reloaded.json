@@ -1,8 +1,8 @@
 {
  "slug": "limit-login-attempts-reloaded",
- "version": "3.4.13",
+ "version": "3.4.14",
  "wordpress": "7.2",
- "run": "20261211T132929Z",
+ "run": "20261223T133255Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -20,14 +20,14 @@
      "domain": "localhost",
      "session": false,
      "http_only": true,
-     "expires": 1797082232.846252
+     "expires": 1798119237.673888
     }
    ],
    "local_storage": []
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 46,
+ "core_calls_ignored": 47,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],

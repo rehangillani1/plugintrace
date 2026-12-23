@@ -55,8 +55,8 @@
   {
    "slug": "all-in-one-wp-migration",
    "plugin": "All-in-One WP Migration and Backup",
-   "version": "7.114",
-   "tested": "20261127",
+   "version": "7.115",
+   "tested": "20261223",
    "report": "https://plugintrace.com/plugins/all-in-one-wp-migration/",
    "data": "https://plugintrace.com/data/all-in-one-wp-migration.json"
   },
@@ -263,8 +263,8 @@
   {
    "slug": "cookie-law-info",
    "plugin": "CookieYes",
-   "version": "3.6.0",
-   "tested": "20261207",
+   "version": "3.6.1",
+   "tested": "20261223",
    "report": "https://plugintrace.com/plugins/cookie-law-info/",
    "data": "https://plugintrace.com/data/cookie-law-info.json"
   },
@@ -335,8 +335,8 @@
   {
    "slug": "limit-login-attempts-reloaded",
    "plugin": "Limit Login Attempts Security",
-   "version": "3.4.13",
-   "tested": "20261211",
+   "version": "3.4.14",
+   "tested": "20261223",
    "report": "https://plugintrace.com/plugins/limit-login-attempts-reloaded/",
    "data": "https://plugintrace.com/data/limit-login-attempts-reloaded.json"
   },
@@ -599,8 +599,8 @@
   {
    "slug": "fluent-smtp",
    "plugin": "FluentSMTP",
-   "version": "2.5.0",
-   "tested": "20261207",
+   "version": "2.6.0",
+   "tested": "20261223",
    "report": "https://plugintrace.com/plugins/fluent-smtp/",
    "data": "https://plugintrace.com/data/fluent-smtp.json"
   },
@@ -679,8 +679,8 @@
   {
    "slug": "forminator",
    "plugin": "Forminator Forms",
-   "version": "1.59.0",
-   "tested": "20261214",
+   "version": "1.59.1",
+   "tested": "20261223",
    "report": "https://plugintrace.com/plugins/forminator/",
    "data": "https://plugintrace.com/data/forminator.json"
   },
@@ -719,8 +719,8 @@
   {
    "slug": "premium-addons-for-elementor",
    "plugin": "Premium Addons for Elementor",
-   "version": "4.11.129",
-   "tested": "20261217",
+   "version": "4.11.131",
+   "tested": "20261223",
    "report": "https://plugintrace.com/plugins/premium-addons-for-elementor/",
    "data": "https://plugintrace.com/data/premium-addons-for-elementor.json"
   },

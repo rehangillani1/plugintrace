@@ -1,8 +1,8 @@
 {
  "slug": "premium-addons-for-elementor",
- "version": "4.11.129",
+ "version": "4.11.131",
  "wordpress": "7.2",
- "run": "20261217T013857Z",
+ "run": "20261223T134421Z",
  "method": 2,
  "outbound": [
   {
@@ -17,7 +17,7 @@
     "admin"
    ],
    "code_at": [
-    "admin/includes/admin-notices.php:547"
+    "admin/includes/admin-notices.php:567"
    ],
    "body_keys": [],
    "query_keys": [],

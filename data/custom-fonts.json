@@ -1,0 +1,55 @@
+{
+ "slug": "custom-fonts",
+ "version": "2.1.19",
+ "wordpress": "7.2",
+ "run": "20261209T134843Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 46,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "_custom_fonts_db_version",
+    "bcf_custom_fonts_2_0_2_migration",
+    "bsf_analytics_installed_time"
+   ],
+   "left_after_uninstall": [
+    "_custom_fonts_db_version",
+    "bcf_custom_fonts_2_0_2_migration",
+    "bsf_analytics_installed_time"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

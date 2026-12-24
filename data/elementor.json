@@ -1,8 +1,8 @@
 {
  "slug": "elementor",
- "version": "4.4.3",
- "wordpress": "7.1.5",
- "run": "20261209T011424Z",
+ "version": "4.4.4",
+ "wordpress": "7.2",
+ "run": "20261221T132119Z",
  "method": 2,
  "outbound": [
   {
@@ -116,6 +116,27 @@
   {
    "method": "GET",
    "host": "assets.elementor.com",
+   "path": "/onboarding/v1/flow.json",
+   "count": 1,
+   "phases": [
+    "use"
+   ],
+   "contexts": [
+    "admin"
+   ],
+   "code_at": [
+    "includes/editor-assets-api.php:158"
+   ],
+   "body_keys": [],
+   "query_keys": [],
+   "sends": [],
+   "status": [
+    "200"
+   ]
+  },
+  {
+   "method": "GET",
+   "host": "assets.elementor.com",
    "path": "/editor-promotions/v1/pointer.json",
    "count": 1,
    "phases": [
@@ -197,7 +218,7 @@
    "outside_http_api": false
   }
  ],
- "core_calls_ignored": 49,
+ "core_calls_ignored": 46,
  "self_calls": 0,
  "php": "8.3.37",
  "mail": [],
@@ -220,6 +241,7 @@
     "_elementor_design_system_sync_css_meta",
     "_elementor_installed_time",
     "_elementor_onboarding_account_screen_assets",
+    "_elementor_onboarding_flow_assets",
     "elementor_active_kit",
     "elementor_atomic_widgets_db_version",
     "elementor_events_db_version",
@@ -240,6 +262,7 @@
     "_elementor_ab_testing_data",
     "_elementor_installed_time",
     "_elementor_onboarding_account_screen_assets",
+    "_elementor_onboarding_flow_assets",
     "elementor_active_kit",
     "elementor_atomic_widgets_db_version",
     "elementor_events_db_version",

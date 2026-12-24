@@ -42,5 +42,27 @@
    },
    "cache_safe": true
   }
+ },
+ {
+  "version": "4.4.4",
+  "run": "20261221T132119Z",
+  "wordpress": "7.2",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [
+    "assets.elementor.com",
+    "my.elementor.com"
+   ],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 0,
+    "options": 19,
+    "tables": 1
+   },
+   "cache_safe": true
+  }
  }
 ]

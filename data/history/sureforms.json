@@ -1,0 +1,59 @@
+[
+ {
+  "version": "2.14.5",
+  "run": "20261209T134716Z",
+  "wordpress": "7.2",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 1,
+    "options": 13,
+    "tables": 6
+   },
+   "cache_safe": true
+  }
+ },
+ {
+  "version": "2.14.6",
+  "run": "20261216T134622Z",
+  "wordpress": "7.2",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 1,
+    "options": 13,
+    "tables": 6
+   },
+   "cache_safe": true
+  }
+ },
+ {
+  "version": "2.14.7",
+  "run": "20261221T135209Z",
+  "wordpress": "7.2",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 1,
+    "options": 13,
+    "tables": 6
+   },
+   "cache_safe": true
+  }
+ }
+]

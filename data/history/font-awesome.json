@@ -1,0 +1,26 @@
+[
+ {
+  "version": "5.2.1",
+  "run": "20261129T013621Z",
+  "wordpress": "7.1.5",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [
+    "api.fontawesome.com",
+    "use.fontawesome.com"
+   ],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [
+    "use.fontawesome.com"
+   ],
+   "left": {
+    "cron": 0,
+    "options": 0,
+    "tables": 0
+   },
+   "cache_safe": true
+  }
+ }
+]

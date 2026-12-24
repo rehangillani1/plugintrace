@@ -1,0 +1,91 @@
+{
+ "slug": "backwpup",
+ "version": "5.7.10",
+ "wordpress": "7.2",
+ "run": "20261223T015115Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [
+    {
+     "name": "PHPSESSID",
+     "domain": "localhost",
+     "session": true,
+     "http_only": false,
+     "expires": -1
+    }
+   ],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 46,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_bwpup_backups"
+   ],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "backwpup_activation_time",
+    "backwpup_archiveformat",
+    "backwpup_cfg_gzlogs",
+    "backwpup_cfg_hash",
+    "backwpup_cfg_httpauthpassword",
+    "backwpup_cfg_httpauthuser",
+    "backwpup_cfg_jobdooutput",
+    "backwpup_cfg_jobmaxexecutiontime",
+    "backwpup_cfg_jobrunauthkey",
+    "backwpup_cfg_jobstepretry",
+    "backwpup_cfg_jobwaittimems",
+    "backwpup_cfg_keepplugindata",
+    "backwpup_cfg_logfolder",
+    "backwpup_cfg_loglevel",
+    "backwpup_cfg_mailaddresslog",
+    "backwpup_cfg_mailaddresssenderlog",
+    "backwpup_cfg_mailerroronly",
+    "backwpup_cfg_maxlogs",
+    "backwpup_cfg_showadminbar",
+    "backwpup_cfg_showfoldersize",
+    "backwpup_cfg_windows",
+    "backwpup_first_backup_job_id",
+    "backwpup_first_install_ts",
+    "backwpup_install_type",
+    "backwpup_jobs",
+    "backwpup_onboarding",
+    "backwpup_previous_version",
+    "backwpup_restore_dir_token",
+    "backwpup_version",
+    "bwpup_backups_version"
+   ],
+   "left_after_uninstall": []
+  },
+  "cron": {
+   "added": [
+    "backwpup_check_cleanup",
+    "backwpup_cron"
+   ],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

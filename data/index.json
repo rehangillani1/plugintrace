@@ -15,8 +15,8 @@
   {
    "slug": "elementor",
    "plugin": "Elementor Agent Ready Website Builder",
-   "version": "4.4.3",
-   "tested": "20261209",
+   "version": "4.4.4",
+   "tested": "20261221",
    "report": "https://plugintrace.com/plugins/elementor/",
    "data": "https://plugintrace.com/data/elementor.json"
   },
@@ -527,8 +527,8 @@
   {
    "slug": "gtranslate",
    "plugin": "Translate WordPress with GTranslate",
-   "version": "5.0.2",
-   "tested": "20261126",
+   "version": "5.0.3",
+   "tested": "20261222",
    "report": "https://plugintrace.com/plugins/gtranslate/",
    "data": "https://plugintrace.com/data/gtranslate.json"
   },
@@ -749,6 +749,22 @@
    "data": "https://plugintrace.com/data/pojo-accessibility.json"
   },
   {
+   "slug": "taxonomy-terms-order",
+   "plugin": "Category Order and Taxonomy Terms Order",
+   "version": "2.1",
+   "tested": "20261128",
+   "report": "https://plugintrace.com/plugins/taxonomy-terms-order/",
+   "data": "https://plugintrace.com/data/taxonomy-terms-order.json"
+  },
+  {
+   "slug": "webp-converter-for-media",
+   "plugin": "Converter for Media",
+   "version": "6.7.5",
+   "tested": "20261208",
+   "report": "https://plugintrace.com/plugins/webp-converter-for-media/",
+   "data": "https://plugintrace.com/data/webp-converter-for-media.json"
+  },
+  {
    "slug": "disable-gutenberg",
    "plugin": "Disable Gutenberg",
    "version": "3.4",
@@ -799,10 +815,42 @@
   {
    "slug": "ninja-forms",
    "plugin": "Ninja Forms",
-   "version": "3.16.3",
-   "tested": "20261214",
+   "version": "3.16.4",
+   "tested": "20261222",
    "report": "https://plugintrace.com/plugins/ninja-forms/",
    "data": "https://plugintrace.com/data/ninja-forms.json"
+  },
+  {
+   "slug": "redis-cache",
+   "plugin": "Redis Object Cache",
+   "version": "3.1.2",
+   "tested": "20261223",
+   "report": "https://plugintrace.com/plugins/redis-cache/",
+   "data": "https://plugintrace.com/data/redis-cache.json"
+  },
+  {
+   "slug": "speedycache",
+   "plugin": "SpeedyCache",
+   "version": "1.4.4",
+   "tested": "20261128",
+   "report": "https://plugintrace.com/plugins/speedycache/",
+   "data": "https://plugintrace.com/data/speedycache.json"
+  },
+  {
+   "slug": "sureforms",
+   "plugin": "SureForms",
+   "version": "2.14.7",
+   "tested": "20261221",
+   "report": "https://plugintrace.com/plugins/sureforms/",
+   "data": "https://plugintrace.com/data/sureforms.json"
+  },
+  {
+   "slug": "under-construction-page",
+   "plugin": "Under Construction",
+   "version": "5.83",
+   "tested": "20261128",
+   "report": "https://plugintrace.com/plugins/under-construction-page/",
+   "data": "https://plugintrace.com/data/under-construction-page.json"
   },
   {
    "slug": "wp-statistics",
@@ -811,6 +859,38 @@
    "tested": "20261213",
    "report": "https://plugintrace.com/plugins/wp-statistics/",
    "data": "https://plugintrace.com/data/wp-statistics.json"
+  },
+  {
+   "slug": "backwpup",
+   "plugin": "BackWPup",
+   "version": "5.7.10",
+   "tested": "20261223",
+   "report": "https://plugintrace.com/plugins/backwpup/",
+   "data": "https://plugintrace.com/data/backwpup.json"
+  },
+  {
+   "slug": "cookieadmin",
+   "plugin": "CookieAdmin",
+   "version": "1.2.8",
+   "tested": "20261217",
+   "report": "https://plugintrace.com/plugins/cookieadmin/",
+   "data": "https://plugintrace.com/data/cookieadmin.json"
+  },
+  {
+   "slug": "custom-fonts",
+   "plugin": "Custom Fonts",
+   "version": "2.1.19",
+   "tested": "20261209",
+   "report": "https://plugintrace.com/plugins/custom-fonts/",
+   "data": "https://plugintrace.com/data/custom-fonts.json"
+  },
+  {
+   "slug": "font-awesome",
+   "plugin": "Font Awesome",
+   "version": "5.2.1",
+   "tested": "20261129",
+   "report": "https://plugintrace.com/plugins/font-awesome/",
+   "data": "https://plugintrace.com/data/font-awesome.json"
   },
   {
    "slug": "add-to-any",

@@ -1,0 +1,62 @@
+{
+ "slug": "webp-converter-for-media",
+ "version": "6.7.5",
+ "wordpress": "7.1.5",
+ "run": "20261208T013106Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [
+    {
+     "host": "mattplugins.com",
+     "path": "/images/matt-plugins-logo.png",
+     "type": "image",
+     "count": 2,
+     "query_keys": []
+    }
+   ],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 48,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "webpc_is_new_installation",
+    "webpc_latest_version",
+    "webpc_notice_pro_version",
+    "webpc_notice_thanks",
+    "webpc_stats_first_version",
+    "webpc_stats_installation_date"
+   ],
+   "left_after_uninstall": []
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

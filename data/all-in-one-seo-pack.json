@@ -2,7 +2,7 @@
  "slug": "all-in-one-seo-pack",
  "version": "",
  "wordpress": "7.2",
- "run": "20261223T132354Z",
+ "run": "20261224T012026Z",
  "method": 2,
  "outbound": [
   {
@@ -218,7 +218,7 @@
  "dns_hosts": [],
  "core_calls_ignored": 46,
  "self_calls": 1,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,

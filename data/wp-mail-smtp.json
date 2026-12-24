@@ -2,7 +2,7 @@
  "slug": "wp-mail-smtp",
  "version": "",
  "wordpress": "7.2",
- "run": "20261223T132225Z",
+ "run": "20261224T011855Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,9 +19,9 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 47,
+ "core_calls_ignored": 46,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,

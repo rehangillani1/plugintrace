@@ -2,7 +2,7 @@
  "slug": "wpforms-lite",
  "version": "",
  "wordpress": "7.2",
- "run": "20261223T131925Z",
+ "run": "20261224T011721Z",
  "method": 2,
  "outbound": [
   {
@@ -64,7 +64,7 @@
  "dns_hosts": [],
  "core_calls_ignored": 46,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,

@@ -1,8 +1,8 @@
 {
  "slug": "premium-addons-for-elementor",
- "version": "4.11.131",
+ "version": "4.11.132",
  "wordpress": "7.2",
- "run": "20261223T134421Z",
+ "run": "20261225T013126Z",
  "method": 2,
  "outbound": [
   {
@@ -43,7 +43,7 @@
  "dns_hosts": [],
  "core_calls_ignored": 46,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,

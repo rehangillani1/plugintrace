@@ -2,7 +2,7 @@
  "slug": "wp-mail-smtp",
  "version": "",
  "wordpress": "7.2",
- "run": "20261225T011545Z",
+ "run": "20261225T131716Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,7 +19,7 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 46,
+ "core_calls_ignored": 47,
  "self_calls": 0,
  "php": "8.3.38",
  "mail": [],

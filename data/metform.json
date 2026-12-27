@@ -1,8 +1,8 @@
 {
  "slug": "metform",
- "version": "4.4.0",
+ "version": "4.4.1",
  "wordpress": "7.2",
- "run": "20261220T134145Z",
+ "run": "20261227T134125Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -33,6 +33,13 @@
     },
     {
      "host": "fonts.gstatic.com",
+     "path": "/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3KUBGEe.woff2",
+     "type": "font",
+     "count": 2,
+     "query_keys": []
+    },
+    {
+     "host": "fonts.gstatic.com",
      "path": "/s/roboto/v51/KFO5CnqEu92Fr1Mu53ZEC9_Vu3r1gIhOszmkBnka.woff2",
      "type": "font",
      "count": 2,
@@ -53,7 +60,7 @@
  "dns_hosts": [],
  "core_calls_ignored": 46,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,

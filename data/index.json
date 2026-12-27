@@ -7,8 +7,8 @@
   {
    "slug": "contact-form-7",
    "plugin": "Contact Form 7",
-   "version": "6.2.6",
-   "tested": "20261124",
+   "version": "6.2.7",
+   "tested": "20261227",
    "report": "https://plugintrace.com/plugins/contact-form-7/",
    "data": "https://plugintrace.com/data/contact-form-7.json"
   },
@@ -807,8 +807,8 @@
   {
    "slug": "metform",
    "plugin": "MetForm",
-   "version": "4.4.0",
-   "tested": "20261220",
+   "version": "4.4.1",
+   "tested": "20261227",
    "report": "https://plugintrace.com/plugins/metform/",
    "data": "https://plugintrace.com/data/metform.json"
   },

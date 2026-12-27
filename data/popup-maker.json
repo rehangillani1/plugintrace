@@ -1,8 +1,8 @@
 {
  "slug": "popup-maker",
- "version": "1.25.0",
- "wordpress": "7.1.5",
- "run": "20261127T012958Z",
+ "version": "",
+ "wordpress": "7.2",
+ "run": "20261227T013908Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,9 +19,9 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 46,
  "self_calls": 2,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,

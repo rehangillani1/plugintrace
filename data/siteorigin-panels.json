@@ -1,0 +1,83 @@
+{
+ "slug": "siteorigin-panels",
+ "version": "2.39.0",
+ "wordpress": "7.1.5",
+ "run": "20261201T012858Z",
+ "method": 2,
+ "outbound": [
+  {
+   "method": "GET",
+   "host": "siteorigin.com",
+   "path": "/feed/",
+   "count": 1,
+   "phases": [
+    "use"
+   ],
+   "contexts": [
+    "admin"
+   ],
+   "code_at": [
+    "inc/admin-dashboard.php:68"
+   ],
+   "body_keys": [],
+   "query_keys": [],
+   "sends": [],
+   "status": [
+    "200"
+   ]
+  }
+ ],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "siteorigin_panels_active_version",
+    "siteorigin_panels_initial_version",
+    "siteorigin_panels_settings",
+    "widget_siteorigin-panels-builder",
+    "widget_siteorigin-panels-post-content",
+    "widget_siteorigin-panels-postloop"
+   ],
+   "left_after_uninstall": [
+    "siteorigin_panels_active_version",
+    "siteorigin_panels_initial_version",
+    "siteorigin_panels_settings",
+    "widget_siteorigin-panels-builder",
+    "widget_siteorigin-panels-post-content",
+    "widget_siteorigin-panels-postloop"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

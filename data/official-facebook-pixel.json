@@ -1,0 +1,92 @@
+{
+ "slug": "official-facebook-pixel",
+ "version": "5.2.2",
+ "wordpress": "7.1.5",
+ "run": "20261129T013204Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [
+    {
+     "name": "_fbp",
+     "domain": "localhost",
+     "session": false,
+     "http_only": false,
+     "expires": 1803691978.974165
+    }
+   ],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [
+    {
+     "name": "_fbp",
+     "domain": "localhost",
+     "session": false,
+     "http_only": false,
+     "expires": 1803691985.33914
+    }
+   ],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": false,
+  "findings": [
+   {
+    "detail": "_fbp",
+    "issue": "sets_cookie_for_visitors",
+    "path": "/"
+   },
+   {
+    "detail": "_fbp",
+    "issue": "sets_cookie_for_visitors",
+    "path": "/?p=1"
+   },
+   {
+    "detail": "_fbp",
+    "issue": "sets_cookie_for_visitors",
+    "path": "/?s=test"
+   },
+   {
+    "detail": "_fbp",
+    "issue": "sets_cookie_for_visitors",
+    "path": "/sample-page/"
+   }
+  ]
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "facebook_capi_integration_events_filter",
+    "facebook_capi_integration_status",
+    "is_wordpress_com_hosted"
+   ],
+   "left_after_uninstall": [
+    "facebook_capi_integration_events_filter",
+    "facebook_capi_integration_status",
+    "is_wordpress_com_hosted"
+   ]
+  },
+  "cron": {
+   "added": [],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

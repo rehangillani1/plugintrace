@@ -1,8 +1,8 @@
 {
  "slug": "click-to-chat-for-whatsapp",
- "version": "4.48",
- "wordpress": "7.1.5",
- "run": "20261202T132036Z",
+ "version": "4.49",
+ "wordpress": "7.2",
+ "run": "20261224T133716Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,9 +19,9 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 48,
+ "core_calls_ignored": 46,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,
@@ -36,14 +36,12 @@
    "added": [
     "ht_ctc_chat_options",
     "ht_ctc_othersettings",
-    "ht_ctc_plugin_details",
-    "ht_ctc_s2"
+    "ht_ctc_plugin_details"
    ],
    "left_after_uninstall": [
     "ht_ctc_chat_options",
     "ht_ctc_othersettings",
-    "ht_ctc_plugin_details",
-    "ht_ctc_s2"
+    "ht_ctc_plugin_details"
    ]
   },
   "cron": {

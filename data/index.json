@@ -647,8 +647,8 @@
   {
    "slug": "click-to-chat-for-whatsapp",
    "plugin": "Click to Chat",
-   "version": "4.48",
-   "tested": "20261202",
+   "version": "4.49",
+   "tested": "20261224",
    "report": "https://plugintrace.com/plugins/click-to-chat-for-whatsapp/",
    "data": "https://plugintrace.com/data/click-to-chat-for-whatsapp.json"
   },
@@ -891,6 +891,86 @@
    "tested": "20261129",
    "report": "https://plugintrace.com/plugins/font-awesome/",
    "data": "https://plugintrace.com/data/font-awesome.json"
+  },
+  {
+   "slug": "ga-google-analytics",
+   "plugin": "GA Google Analytics",
+   "version": "20261112",
+   "tested": "20261130",
+   "report": "https://plugintrace.com/plugins/ga-google-analytics/",
+   "data": "https://plugintrace.com/data/ga-google-analytics.json"
+  },
+  {
+   "slug": "gutenberg",
+   "plugin": "Gutenberg",
+   "version": "24.7.0",
+   "tested": "20261223",
+   "report": "https://plugintrace.com/plugins/gutenberg/",
+   "data": "https://plugintrace.com/data/gutenberg.json"
+  },
+  {
+   "slug": "intuitive-custom-post-order",
+   "plugin": "Intuitive Custom Post Order",
+   "version": "3.2.0",
+   "tested": "20261129",
+   "report": "https://plugintrace.com/plugins/intuitive-custom-post-order/",
+   "data": "https://plugintrace.com/data/intuitive-custom-post-order.json"
+  },
+  {
+   "slug": "kirki",
+   "plugin": "Kirki",
+   "version": "6.5.0",
+   "tested": "20261223",
+   "report": "https://plugintrace.com/plugins/kirki/",
+   "data": "https://plugintrace.com/data/kirki.json"
+  },
+  {
+   "slug": "official-facebook-pixel",
+   "plugin": "Meta pixel for WordPress",
+   "version": "5.2.2",
+   "tested": "20261129",
+   "report": "https://plugintrace.com/plugins/official-facebook-pixel/",
+   "data": "https://plugintrace.com/data/official-facebook-pixel.json"
+  },
+  {
+   "slug": "ocean-extra",
+   "plugin": "Ocean Extra",
+   "version": "2.7.0",
+   "tested": "20261222",
+   "report": "https://plugintrace.com/plugins/ocean-extra/",
+   "data": "https://plugintrace.com/data/ocean-extra.json"
+  },
+  {
+   "slug": "siteorigin-panels",
+   "plugin": "Page Builder by SiteOrigin",
+   "version": "2.39.0",
+   "tested": "20261201",
+   "report": "https://plugintrace.com/plugins/siteorigin-panels/",
+   "data": "https://plugintrace.com/data/siteorigin-panels.json"
+  },
+  {
+   "slug": "pixelyoursite",
+   "plugin": "PixelYourSite",
+   "version": "11.4.10",
+   "tested": "20261221",
+   "report": "https://plugintrace.com/plugins/pixelyoursite/",
+   "data": "https://plugintrace.com/data/pixelyoursite.json"
+  },
+  {
+   "slug": "siteseo",
+   "plugin": "SiteSEO",
+   "version": "1.4.3",
+   "tested": "20261129",
+   "report": "https://plugintrace.com/plugins/siteseo/",
+   "data": "https://plugintrace.com/data/siteseo.json"
+  },
+  {
+   "slug": "honeypot",
+   "plugin": "WP Armour",
+   "version": "2.5.1",
+   "tested": "20261129",
+   "report": "https://plugintrace.com/plugins/honeypot/",
+   "data": "https://plugintrace.com/data/honeypot.json"
   },
   {
    "slug": "add-to-any",

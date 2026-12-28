@@ -1,0 +1,23 @@
+[
+ {
+  "version": "5.2.2",
+  "run": "20261129T013204Z",
+  "wordpress": "7.1.5",
+  "php": "8.3.37",
+  "method": 2,
+  "summary": {
+   "services": [],
+   "sends": [],
+   "visitor_cookies": [
+    "_fbp"
+   ],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 0,
+    "options": 3,
+    "tables": 0
+   },
+   "cache_safe": false
+  }
+ }
+]

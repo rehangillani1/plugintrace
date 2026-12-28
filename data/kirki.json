@@ -1,0 +1,85 @@
+{
+ "slug": "kirki",
+ "version": "6.5.0",
+ "wordpress": "7.2",
+ "run": "20261223T135626Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 46,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_kirki_cm_reference",
+    "wp_kirki_collaborations",
+    "wp_kirki_collaborations_connected",
+    "wp_kirki_collaborations_sent",
+    "wp_kirki_comments",
+    "wp_kirki_comments_seen",
+    "wp_kirki_forms",
+    "wp_kirki_forms_data",
+    "wp_kirki_stage_data",
+    "wp_kirki_stages"
+   ],
+   "left_after_uninstall": [
+    "wp_kirki_cm_reference",
+    "wp_kirki_collaborations",
+    "wp_kirki_collaborations_connected",
+    "wp_kirki_collaborations_sent",
+    "wp_kirki_comments",
+    "wp_kirki_comments_seen",
+    "wp_kirki_forms",
+    "wp_kirki_forms_data",
+    "wp_kirki_stage_data",
+    "wp_kirki_stages"
+   ]
+  },
+  "options": {
+   "added": [
+    "KIRKI_GLOBAL_DATA_POST_TYPE_ID",
+    "kirki_comment_reference_tables_ready",
+    "kirki_installed",
+    "kirki_page_stage_tables_ready",
+    "kirki_version"
+   ],
+   "left_after_uninstall": [
+    "KIRKI_GLOBAL_DATA_POST_TYPE_ID",
+    "kirki_comment_reference_tables_ready",
+    "kirki_installed",
+    "kirki_page_stage_tables_ready",
+    "kirki_version"
+   ]
+  },
+  "cron": {
+   "added": [
+    "kirki_cache_gc"
+   ],
+   "left_after_uninstall": [
+    "kirki_cache_gc"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

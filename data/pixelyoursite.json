@@ -1,0 +1,122 @@
+{
+ "slug": "pixelyoursite",
+ "version": "11.4.10",
+ "wordpress": "7.2",
+ "run": "20261221T135333Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [
+    {
+     "name": "pys_advanced_form_data",
+     "domain": "localhost",
+     "session": false,
+     "http_only": false,
+     "expires": 1800453279.453029
+    }
+   ],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 46,
+ "self_calls": 0,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": false,
+  "findings": [
+   {
+    "detail": "PHPSESSID",
+    "issue": "sets_cookie_for_visitors",
+    "path": "/"
+   },
+   {
+    "detail": "PHPSESSID",
+    "issue": "sets_cookie_for_visitors",
+    "path": "/?p=1"
+   },
+   {
+    "detail": "PHPSESSID",
+    "issue": "sets_cookie_for_visitors",
+    "path": "/?s=test"
+   },
+   {
+    "detail": "PHPSESSID",
+    "issue": "sets_cookie_for_visitors",
+    "path": "/sample-page/"
+   },
+   {
+    "detail": "no-store, no-cache, must-revalidate",
+    "issue": "no_cache_header",
+    "path": "/"
+   },
+   {
+    "detail": "no-store, no-cache, must-revalidate",
+    "issue": "no_cache_header",
+    "path": "/?p=1"
+   },
+   {
+    "detail": "no-store, no-cache, must-revalidate",
+    "issue": "no_cache_header",
+    "path": "/?s=test"
+   },
+   {
+    "detail": "no-store, no-cache, must-revalidate",
+    "issue": "no_cache_header",
+    "path": "/sample-page/"
+   }
+  ]
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_pys_options",
+    "wp_pys_purchase_report"
+   ],
+   "left_after_uninstall": [
+    "wp_pys_options"
+   ]
+  },
+  "options": {
+   "added": [
+    "free_expiration_chain_notice_dismissed_at",
+    "free_next_chain_notice",
+    "pys_core_free_version",
+    "pys_custom_event_migrate_free",
+    "pys_free_log_file_suffix",
+    "pys_free_options_backfilled_version",
+    "pys_pbid_secret",
+    "pys_updated_at"
+   ],
+   "left_after_uninstall": [
+    "free_expiration_chain_notice_dismissed_at",
+    "free_next_chain_notice",
+    "pys_core_free_version",
+    "pys_custom_event_migrate_free",
+    "pys_free_log_file_suffix",
+    "pys_free_options_backfilled_version",
+    "pys_pbid_secret",
+    "pys_updated_at"
+   ]
+  },
+  "cron": {
+   "added": [
+    "pys_purchase_report_refresh",
+    "pys_purchase_report_summary"
+   ],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

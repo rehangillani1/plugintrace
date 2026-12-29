@@ -1,8 +1,8 @@
 {
  "slug": "litespeed-cache",
- "version": "7.9.5",
+ "version": "7.9.6",
  "wordpress": "7.2",
- "run": "20261211T012256Z",
+ "run": "20261229T011456Z",
  "method": 2,
  "outbound": [
   {
@@ -97,7 +97,7 @@
  ],
  "core_calls_ignored": 46,
  "self_calls": 1,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,

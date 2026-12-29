@@ -143,8 +143,8 @@
   {
    "slug": "insert-headers-and-footers",
    "plugin": "WPCode",
-   "version": "2.4.3",
-   "tested": "20261203",
+   "version": "2.4.4",
+   "tested": "20261229",
    "report": "https://plugintrace.com/plugins/insert-headers-and-footers/",
    "data": "https://plugintrace.com/data/insert-headers-and-footers.json"
   },
@@ -663,8 +663,8 @@
   {
    "slug": "easy-table-of-contents",
    "plugin": "Easy Table of Contents",
-   "version": "2.0.91",
-   "tested": "20261127",
+   "version": "2.0.92",
+   "tested": "20261229",
    "report": "https://plugintrace.com/plugins/easy-table-of-contents/",
    "data": "https://plugintrace.com/data/easy-table-of-contents.json"
   },

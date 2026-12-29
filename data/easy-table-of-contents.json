@@ -1,8 +1,8 @@
 {
  "slug": "easy-table-of-contents",
- "version": "2.0.91",
- "wordpress": "7.1.5",
- "run": "20261127T132000Z",
+ "version": "2.0.92",
+ "wordpress": "7.2",
+ "run": "20261229T133400Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,9 +19,9 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 46,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,

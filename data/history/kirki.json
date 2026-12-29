@@ -1,24 +1,5 @@
 [
  {
-  "version": "6.4.6",
-  "run": "20261211T133933Z",
-  "wordpress": "7.2",
-  "php": "8.3.37",
-  "method": 2,
-  "summary": {
-   "services": [],
-   "sends": [],
-   "visitor_cookies": [],
-   "visitor_hosts": [],
-   "left": {
-    "cron": 1,
-    "options": 5,
-    "tables": 10
-   },
-   "cache_safe": true
-  }
- },
- {
   "version": "6.4.7",
   "run": "20261217T134847Z",
   "wordpress": "7.2",

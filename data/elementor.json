@@ -1,8 +1,8 @@
 {
  "slug": "elementor",
- "version": "4.4.4",
+ "version": "4.4.5",
  "wordpress": "7.2",
- "run": "20261221T132119Z",
+ "run": "20261230T012151Z",
  "method": 2,
  "outbound": [
   {
@@ -220,7 +220,7 @@
  ],
  "core_calls_ignored": 46,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,

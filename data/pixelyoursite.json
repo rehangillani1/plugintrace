@@ -1,8 +1,8 @@
 {
  "slug": "pixelyoursite",
- "version": "11.4.10",
+ "version": "11.4.11",
  "wordpress": "7.2",
- "run": "20261221T135333Z",
+ "run": "20261230T135335Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -20,7 +20,7 @@
      "domain": "localhost",
      "session": false,
      "http_only": false,
-     "expires": 1800453279.453029
+     "expires": 1801230887.129401
     }
    ],
    "local_storage": []
@@ -29,7 +29,7 @@
  "dns_hosts": [],
  "core_calls_ignored": 46,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": false,

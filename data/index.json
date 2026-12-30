@@ -15,7 +15,7 @@
   {
    "slug": "elementor",
    "plugin": "Elementor Agent Ready Website Builder",
-   "version": "4.4.5",
+   "version": "4.4.6",
    "tested": "20261230",
    "report": "https://plugintrace.com/plugins/elementor/",
    "data": "https://plugintrace.com/data/elementor.json"
@@ -287,8 +287,8 @@
   {
    "slug": "elementskit-lite",
    "plugin": "ElementsKit Elementor Addons",
-   "version": "4.6.0",
-   "tested": "20261221",
+   "version": "4.7.0",
+   "tested": "20261230",
    "report": "https://plugintrace.com/plugins/elementskit-lite/",
    "data": "https://plugintrace.com/data/elementskit-lite.json"
   },
@@ -935,8 +935,8 @@
   {
    "slug": "ocean-extra",
    "plugin": "Ocean Extra",
-   "version": "2.7.0",
-   "tested": "20261222",
+   "version": "2.7.1",
+   "tested": "20261230",
    "report": "https://plugintrace.com/plugins/ocean-extra/",
    "data": "https://plugintrace.com/data/ocean-extra.json"
   },
@@ -951,8 +951,8 @@
   {
    "slug": "pixelyoursite",
    "plugin": "PixelYourSite",
-   "version": "11.4.10",
-   "tested": "20261221",
+   "version": "11.4.11",
+   "tested": "20261230",
    "report": "https://plugintrace.com/plugins/pixelyoursite/",
    "data": "https://plugintrace.com/data/pixelyoursite.json"
   },

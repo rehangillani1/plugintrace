@@ -36,5 +36,24 @@
    },
    "cache_safe": true
   }
+ },
+ {
+  "version": "6.5.2",
+  "run": "20261231T013315Z",
+  "wordpress": "7.2",
+  "php": "8.3.38",
+  "method": 2,
+  "summary": {
+   "services": [],
+   "sends": [],
+   "visitor_cookies": [],
+   "visitor_hosts": [],
+   "left": {
+    "cron": 0,
+    "options": 18,
+    "tables": 2
+   },
+   "cache_safe": true
+  }
  }
 ]

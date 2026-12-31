@@ -1,8 +1,8 @@
 {
  "slug": "mainwp-child",
- "version": "6.5.1",
- "wordpress": "7.1.5",
- "run": "20261204T012833Z",
+ "version": "6.5.2",
+ "wordpress": "7.2",
+ "run": "20261231T013315Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,9 +19,9 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 48,
+ "core_calls_ignored": 46,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,

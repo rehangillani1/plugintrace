@@ -1,8 +1,8 @@
 {
  "slug": "speedycache",
- "version": "1.4.4",
- "wordpress": "7.1.5",
- "run": "20261128T014512Z",
+ "version": "1.4.5",
+ "wordpress": "7.2",
+ "run": "20261231T135052Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -19,9 +19,9 @@
   }
  },
  "dns_hosts": [],
- "core_calls_ignored": 42,
+ "core_calls_ignored": 47,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": false,

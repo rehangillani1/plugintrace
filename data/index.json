@@ -615,8 +615,8 @@
   {
    "slug": "creame-whatsapp-me",
    "plugin": "Joinchat",
-   "version": "6.4.7",
-   "tested": "20261228",
+   "version": "6.4.8",
+   "tested": "20261231",
    "report": "https://plugintrace.com/plugins/creame-whatsapp-me/",
    "data": "https://plugintrace.com/data/creame-whatsapp-me.json"
   },
@@ -831,8 +831,8 @@
   {
    "slug": "speedycache",
    "plugin": "SpeedyCache",
-   "version": "1.4.4",
-   "tested": "20261128",
+   "version": "1.4.5",
+   "tested": "20261231",
    "report": "https://plugintrace.com/plugins/speedycache/",
    "data": "https://plugintrace.com/data/speedycache.json"
   },
@@ -1039,8 +1039,8 @@
   {
    "slug": "breeze",
    "plugin": "Breeze Cache",
-   "version": "2.6.9",
-   "tested": "20261222",
+   "version": "2.6.10",
+   "tested": "20261231",
    "report": "https://plugintrace.com/plugins/breeze/",
    "data": "https://plugintrace.com/data/breeze.json"
   },

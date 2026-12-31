@@ -1,0 +1,116 @@
+{
+ "slug": "breeze",
+ "version": "2.6.9",
+ "wordpress": "7.2",
+ "run": "20261222T134836Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [
+    {
+     "name": "breeze_folder_name",
+     "domain": "localhost",
+     "session": true,
+     "http_only": true,
+     "expires": -1
+    }
+   ],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 46,
+ "self_calls": 6,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": false,
+  "findings": [
+   {
+    "detail": "max-age=0",
+    "issue": "no_cache_header",
+    "path": "/"
+   },
+   {
+    "detail": "max-age=0",
+    "issue": "no_cache_header",
+    "path": "/?s=test"
+   },
+   {
+    "detail": "max-age=0",
+    "issue": "no_cache_header",
+    "path": "/sample-page/"
+   },
+   {
+    "detail": "no-cache, max-age=0",
+    "issue": "no_cache_header",
+    "path": "/?p=1"
+   }
+  ]
+ },
+ "storage": {
+  "tables": {
+   "added": [
+    "wp_actionscheduler_actions",
+    "wp_actionscheduler_claims",
+    "wp_actionscheduler_groups",
+    "wp_actionscheduler_logs"
+   ],
+   "left_after_uninstall": [
+    "wp_actionscheduler_actions",
+    "wp_actionscheduler_claims",
+    "wp_actionscheduler_groups",
+    "wp_actionscheduler_logs"
+   ]
+  },
+  "options": {
+   "added": [
+    "action_scheduler_hybrid_store_demarkation",
+    "action_scheduler_lock_async-request-runner",
+    "breeze_advanced_settings",
+    "breeze_basic_settings",
+    "breeze_cdn_integration",
+    "breeze_file_settings",
+    "breeze_first_install",
+    "breeze_heartbeat_settings",
+    "breeze_minify_purged_at",
+    "breeze_preload_settings",
+    "breeze_show_incompatibility",
+    "breeze_varnish_cache",
+    "breeze_version",
+    "schema-ActionScheduler_LoggerSchema",
+    "schema-ActionScheduler_StoreSchema"
+   ],
+   "left_after_uninstall": [
+    "action_scheduler_hybrid_store_demarkation",
+    "action_scheduler_lock_async-request-runner",
+    "breeze_minify_purged_at",
+    "schema-ActionScheduler_LoggerSchema",
+    "schema-ActionScheduler_StoreSchema"
+   ]
+  },
+  "cron": {
+   "added": [
+    "action_scheduler_run_queue",
+    "breeze_minify_sweep_cron",
+    "breeze_minify_sweep_now",
+    "breeze_purge_cache"
+   ],
+   "left_after_uninstall": [
+    "action_scheduler_run_queue",
+    "breeze_minify_sweep_now"
+   ]
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

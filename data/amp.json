@@ -1,0 +1,56 @@
+{
+ "slug": "amp",
+ "version": "2.5.5",
+ "wordpress": "7.1.5",
+ "run": "20261201T013711Z",
+ "method": 2,
+ "outbound": [],
+ "browser": {
+  "ran": true,
+  "visitor": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  },
+  "admin": {
+   "third_party": [],
+   "cookies": [],
+   "local_storage": []
+  }
+ },
+ "dns_hosts": [],
+ "core_calls_ignored": 42,
+ "self_calls": 1,
+ "php": "8.3.37",
+ "mail": [],
+ "caching": {
+  "cache_safe": true,
+  "findings": []
+ },
+ "storage": {
+  "tables": {
+   "added": [],
+   "left_after_uninstall": []
+  },
+  "options": {
+   "added": [
+    "amp-options",
+    "amp_css_transient_monitor_time_series",
+    "amp_url_validation_queue"
+   ],
+   "left_after_uninstall": []
+  },
+  "cron": {
+   "added": [
+    "amp_monitor_css_transient_caching",
+    "amp_validate_urls",
+    "amp_validated_url_stylesheet_gc",
+    "amp_validation_data_gc"
+   ],
+   "left_after_uninstall": []
+  }
+ },
+ "checks": {
+  "admin_logged_in": true
+ }
+}

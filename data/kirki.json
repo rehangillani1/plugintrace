@@ -1,8 +1,8 @@
 {
  "slug": "kirki",
- "version": "6.5.0",
+ "version": "6.5.1",
  "wordpress": "7.2",
- "run": "20261223T135626Z",
+ "run": "20261229T134530Z",
  "method": 2,
  "outbound": [],
  "browser": {
@@ -21,7 +21,7 @@
  "dns_hosts": [],
  "core_calls_ignored": 46,
  "self_calls": 0,
- "php": "8.3.37",
+ "php": "8.3.38",
  "mail": [],
  "caching": {
   "cache_safe": true,
@@ -30,6 +30,8 @@
  "storage": {
   "tables": {
    "added": [
+    "wp_kirki_ai_chat_messages",
+    "wp_kirki_ai_chats",
     "wp_kirki_cm_reference",
     "wp_kirki_collaborations",
     "wp_kirki_collaborations_connected",
@@ -42,6 +44,8 @@
     "wp_kirki_stages"
    ],
    "left_after_uninstall": [
+    "wp_kirki_ai_chat_messages",
+    "wp_kirki_ai_chats",
     "wp_kirki_cm_reference",
     "wp_kirki_collaborations",
     "wp_kirki_collaborations_connected",
@@ -57,6 +61,8 @@
   "options": {
    "added": [
     "KIRKI_GLOBAL_DATA_POST_TYPE_ID",
+    "kirki_ai_chat_schema",
+    "kirki_ai_db_version",
     "kirki_comment_reference_tables_ready",
     "kirki_installed",
     "kirki_page_stage_tables_ready",
@@ -64,6 +70,8 @@
    ],
    "left_after_uninstall": [
     "KIRKI_GLOBAL_DATA_POST_TYPE_ID",
+    "kirki_ai_chat_schema",
+    "kirki_ai_db_version",
     "kirki_comment_reference_tables_ready",
     "kirki_installed",
     "kirki_page_stage_tables_ready",

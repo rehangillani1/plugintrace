@@ -855,8 +855,8 @@
   {
    "slug": "wp-statistics",
    "plugin": "WP Statistics",
-   "version": "14.17.3",
-   "tested": "20261213",
+   "version": "14.17.4",
+   "tested": "20261230",
    "report": "https://plugintrace.com/plugins/wp-statistics/",
    "data": "https://plugintrace.com/data/wp-statistics.json"
   },
@@ -919,8 +919,8 @@
   {
    "slug": "kirki",
    "plugin": "Kirki",
-   "version": "6.5.0",
-   "tested": "20261223",
+   "version": "6.5.1",
+   "tested": "20261229",
    "report": "https://plugintrace.com/plugins/kirki/",
    "data": "https://plugintrace.com/data/kirki.json"
   },
@@ -957,12 +957,36 @@
    "data": "https://plugintrace.com/data/pixelyoursite.json"
   },
   {
+   "slug": "so-widgets-bundle",
+   "plugin": "SiteOrigin Widgets Bundle",
+   "version": "1.78.0",
+   "tested": "20261230",
+   "report": "https://plugintrace.com/plugins/so-widgets-bundle/",
+   "data": "https://plugintrace.com/data/so-widgets-bundle.json"
+  },
+  {
    "slug": "siteseo",
    "plugin": "SiteSEO",
    "version": "1.4.3",
    "tested": "20261129",
    "report": "https://plugintrace.com/plugins/siteseo/",
    "data": "https://plugintrace.com/data/siteseo.json"
+  },
+  {
+   "slug": "template-kit-import",
+   "plugin": "Template Kit",
+   "version": "1.0.17",
+   "tested": "20261130",
+   "report": "https://plugintrace.com/plugins/template-kit-import/",
+   "data": "https://plugintrace.com/data/template-kit-import.json"
+  },
+  {
+   "slug": "translatepress-multilingual",
+   "plugin": "TranslatePress",
+   "version": "3.4.5",
+   "tested": "20261224",
+   "report": "https://plugintrace.com/plugins/translatepress-multilingual/",
+   "data": "https://plugintrace.com/data/translatepress-multilingual.json"
   },
   {
    "slug": "honeypot",
@@ -973,12 +997,68 @@
    "data": "https://plugintrace.com/data/honeypot.json"
   },
   {
+   "slug": "wp-pagenavi",
+   "plugin": "WP-PageNavi",
+   "version": "3.0.1",
+   "tested": "20261129",
+   "report": "https://plugintrace.com/plugins/wp-pagenavi/",
+   "data": "https://plugintrace.com/data/wp-pagenavi.json"
+  },
+  {
    "slug": "add-to-any",
    "plugin": "AddToAny Share Buttons",
    "version": "1.8.18",
    "tested": "20261124",
    "report": "https://plugintrace.com/plugins/add-to-any/",
    "data": "https://plugintrace.com/data/add-to-any.json"
+  },
+  {
+   "slug": "admin-menu-editor",
+   "plugin": "Admin Menu Editor",
+   "version": "1.15.3",
+   "tested": "20261130",
+   "report": "https://plugintrace.com/plugins/admin-menu-editor/",
+   "data": "https://plugintrace.com/data/admin-menu-editor.json"
+  },
+  {
+   "slug": "amp",
+   "plugin": "AMP",
+   "version": "2.5.5",
+   "tested": "20261201",
+   "report": "https://plugintrace.com/plugins/amp/",
+   "data": "https://plugintrace.com/data/amp.json"
+  },
+  {
+   "slug": "blocksy-companion",
+   "plugin": "Blocksy Companion",
+   "version": "2.1.67",
+   "tested": "20261230",
+   "report": "https://plugintrace.com/plugins/blocksy-companion/",
+   "data": "https://plugintrace.com/data/blocksy-companion.json"
+  },
+  {
+   "slug": "breeze",
+   "plugin": "Breeze Cache",
+   "version": "2.6.9",
+   "tested": "20261222",
+   "report": "https://plugintrace.com/plugins/breeze/",
+   "data": "https://plugintrace.com/data/breeze.json"
+  },
+  {
+   "slug": "child-theme-configurator",
+   "plugin": "Child Theme Configurator",
+   "version": "2.6.7",
+   "tested": "20261201",
+   "report": "https://plugintrace.com/plugins/child-theme-configurator/",
+   "data": "https://plugintrace.com/data/child-theme-configurator.json"
+  },
+  {
+   "slug": "coblocks",
+   "plugin": "Page Builder Gutenberg Blocks",
+   "version": "3.1.17",
+   "tested": "20261201",
+   "report": "https://plugintrace.com/plugins/coblocks/",
+   "data": "https://plugintrace.com/data/coblocks.json"
   }
  ]
 }

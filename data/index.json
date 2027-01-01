@@ -191,8 +191,8 @@
   {
    "slug": "redirection",
    "plugin": "Redirection",
-   "version": "5.10.1",
-   "tested": "20261124",
+   "version": "5.11.0",
+   "tested": "20270101",
    "report": "https://plugintrace.com/plugins/redirection/",
    "data": "https://plugintrace.com/data/redirection.json"
   },

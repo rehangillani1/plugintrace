@@ -2,7 +2,7 @@
  "slug": "wp-mail-smtp",
  "version": "",
  "wordpress": "7.2",
- "run": "20270101T011455Z",
+ "run": "20270101T131614Z",
  "method": 2,
  "outbound": [],
  "browser": {
